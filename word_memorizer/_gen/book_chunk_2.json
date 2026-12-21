@@ -1,0 +1,832 @@
+{
+  "canteen": [
+    "n.",
+    "食堂；餐厅",
+    "We had lunch in the school canteen."
+  ],
+  "carbon": [
+    "n.",
+    "碳",
+    "Too much carbon is bad for the earth."
+  ],
+  "cargo": [
+    "n.",
+    "货物",
+    "The ship carried a heavy cargo."
+  ],
+  "carpenter": [
+    "n.",
+    "木匠",
+    "The carpenter made a strong wooden chair."
+  ],
+  "carpet": [
+    "n.",
+    "地毯",
+    "She laid a red carpet on the floor."
+  ],
+  "carrier": [
+    "n.",
+    "运输公司；载体",
+    "The airline is a major carrier."
+  ],
+  "carrot": [
+    "n.",
+    "胡萝卜",
+    "Rabbits love to eat carrots."
+  ],
+  "cart": [
+    "n./v.",
+    "手推车；用车装运",
+    "He pushed the cart to the shop."
+  ],
+  "cartoon": [
+    "n.",
+    "卡通；漫画",
+    "The children watch a cartoon every evening."
+  ],
+  "cast": [
+    "v./n.",
+    "投掷；演员阵容",
+    "Please cast your vote by Friday."
+  ],
+  "catalogue": [
+    "n.",
+    "目录",
+    "Look up the price in the catalogue."
+  ],
+  "cattle": [
+    "n.",
+    "牛；牲口",
+    "The farmer keeps cattle on his land."
+  ],
+  "caution": [
+    "n.",
+    "谨慎；警告",
+    "Drive with caution on icy roads."
+  ],
+  "ceiling": [
+    "n.",
+    "天花板；上限",
+    "There is a lamp on the ceiling."
+  ],
+  "celebrate": [
+    "v.",
+    "庆祝",
+    "We celebrated her birthday with a cake."
+  ],
+  "cell": [
+    "n.",
+    "细胞；小室",
+    "A single cell can divide into two."
+  ],
+  "cement": [
+    "n./v.",
+    "水泥；巩固",
+    "The workers mixed sand and cement."
+  ],
+  "centimetre": [
+    "n.",
+    "厘米",
+    "The stick is twenty centimetres long."
+  ],
+  "cereal": [
+    "n.",
+    "谷类食品；谷物",
+    "I eat cereal for breakfast."
+  ],
+  "certificate": [
+    "n.",
+    "证书；证明",
+    "She got a certificate for the course."
+  ],
+  "champion": [
+    "n.",
+    "冠军",
+    "He became the national swimming champion."
+  ],
+  "chaos": [
+    "n.",
+    "混乱",
+    "The storm turned the city into chaos."
+  ],
+  "charm": [
+    "n./v.",
+    "魅力；吸引",
+    "The small town has a special charm."
+  ],
+  "chart": [
+    "n.",
+    "图表",
+    "The chart shows sales by month."
+  ],
+  "chat": [
+    "v./n.",
+    "闲聊；聊天",
+    "We had a chat over coffee."
+  ],
+  "cheek": [
+    "n.",
+    "脸颊",
+    "Tears ran down her left cheek."
+  ],
+  "chef": [
+    "n.",
+    "厨师",
+    "The chef cooked us a fine dinner."
+  ],
+  "cheque": [
+    "n.",
+    "支票",
+    "He wrote a cheque for two hundred pounds."
+  ],
+  "chew": [
+    "v.",
+    "咀嚼",
+    "Chew your food slowly and well."
+  ],
+  "chill": [
+    "n./v.",
+    "寒意；使冷却",
+    "There was a chill in the air."
+  ],
+  "choke": [
+    "v.",
+    "窒息；噎住",
+    "The smoke made me choke."
+  ],
+  "chore": [
+    "n.",
+    "日常杂务",
+    "Washing dishes is my daily chore."
+  ],
+  "church": [
+    "n.",
+    "教堂",
+    "They were married in a small church."
+  ],
+  "circulate": [
+    "v.",
+    "循环；传播",
+    "Blood circulates through the body."
+  ],
+  "circus": [
+    "n.",
+    "马戏团",
+    "We saw a clown at the circus."
+  ],
+  "cite": [
+    "v.",
+    "引用；举例",
+    "Please cite your sources in the report."
+  ],
+  "civilian": [
+    "n.",
+    "平民",
+    "Many civilians were hurt in the war."
+  ],
+  "clap": [
+    "v./n.",
+    "鼓掌；拍手",
+    "The audience clapped for a long time."
+  ],
+  "clash": [
+    "v./n.",
+    "冲突；抵触",
+    "The two opinions clash with each other."
+  ],
+  "classic": [
+    "adj./n.",
+    "经典的；名著",
+    "This novel is a classic of English literature."
+  ],
+  "clause": [
+    "n.",
+    "条款；从句",
+    "Read every clause of the contract."
+  ],
+  "claw": [
+    "n./v.",
+    "爪子；抓",
+    "The cat caught a bird with its claw."
+  ],
+  "clay": [
+    "n.",
+    "黏土",
+    "She made a cup from clay."
+  ],
+  "click": [
+    "v./n.",
+    "点击；发出咔嗒声",
+    "Click the button to open the menu."
+  ],
+  "client": [
+    "n.",
+    "客户；委托人",
+    "The lawyer met his client this morning."
+  ],
+  "climax": [
+    "n.",
+    "高潮；顶点",
+    "The film reaches its climax at the end."
+  ],
+  "cling": [
+    "v.",
+    "紧握；粘附",
+    "The child clings to her mother's hand."
+  ],
+  "clockwise": [
+    "adv./adj.",
+    "顺时针方向地",
+    "Turn the key clockwise to open it."
+  ],
+  "clone": [
+    "v./n.",
+    "克隆；复制品",
+    "Scientists cloned a sheep in 1996."
+  ],
+  "clothe": [
+    "v.",
+    "给…穿衣；覆盖",
+    "They clothe the poor and feed them."
+  ],
+  "coarse": [
+    "adj.",
+    "粗糙的；粗俗的",
+    "The sand was coarse under my feet."
+  ],
+  "coherent": [
+    "adj.",
+    "连贯的；条理清楚的",
+    "Give me a coherent answer, please."
+  ],
+  "collaborate": [
+    "v.",
+    "合作",
+    "The two schools collaborate on research."
+  ],
+  "collar": [
+    "n.",
+    "衣领；项圈",
+    "He loosened his collar in the heat."
+  ],
+  "colleague": [
+    "n.",
+    "同事",
+    "My colleague helped me finish the work."
+  ],
+  "colony": [
+    "n.",
+    "殖民地；群体",
+    "The ants built a large colony."
+  ],
+  "comedy": [
+    "n.",
+    "喜剧",
+    "We watched a comedy last night."
+  ],
+  "commerce": [
+    "n.",
+    "商业；贸易",
+    "The city is a centre of commerce."
+  ],
+  "commission": [
+    "n./v.",
+    "委员会；佣金",
+    "He earns a ten percent commission."
+  ],
+  "commit": [
+    "v.",
+    "犯（罪）；承诺",
+    "Don't commit a crime for money."
+  ],
+  "commodity": [
+    "n.",
+    "商品；日用品",
+    "Rice is a major commodity here."
+  ],
+  "commune": [
+    "n.",
+    "公社；社区",
+    "They lived together in a small commune."
+  ],
+  "compact": [
+    "adj./v.",
+    "紧凑的；压缩",
+    "This compact camera fits my pocket."
+  ],
+  "compass": [
+    "n.",
+    "指南针；圆规",
+    "Use a compass to find north."
+  ],
+  "compel": [
+    "v.",
+    "强迫；迫使",
+    "Bad weather compelled us to stay home."
+  ],
+  "compensate": [
+    "v.",
+    "补偿；赔偿",
+    "The company must compensate the workers."
+  ],
+  "complicate": [
+    "v.",
+    "使复杂",
+    "Don't complicate a simple matter."
+  ],
+  "component": [
+    "n.",
+    "组成部分；部件",
+    "Each component of the machine is tested."
+  ],
+  "composition": [
+    "n.",
+    "作文；构成",
+    "Write a composition about your holiday."
+  ],
+  "compound": [
+    "n./adj.",
+    "化合物；复合的",
+    "Water is a simple chemical compound."
+  ],
+  "comprehend": [
+    "v.",
+    "理解；领会",
+    "I could not comprehend his reasons."
+  ],
+  "compulsory": [
+    "adj.",
+    "义务的；强制的",
+    "Education is compulsory for children here."
+  ],
+  "concrete": [
+    "adj./n.",
+    "具体的；混凝土",
+    "Give me a concrete example, please."
+  ],
+  "condemn": [
+    "v.",
+    "谴责；判刑",
+    "The world condemned the attack."
+  ],
+  "condense": [
+    "v.",
+    "浓缩；压缩",
+    "Please condense your report to one page."
+  ],
+  "confess": [
+    "v.",
+    "承认；坦白",
+    "He confessed that he had stolen the money."
+  ],
+  "confront": [
+    "v.",
+    "面对；对抗",
+    "She had to confront her fear."
+  ],
+  "consensus": [
+    "n.",
+    "共识；一致意见",
+    "The team reached a consensus quickly."
+  ],
+  "consent": [
+    "n./v.",
+    "同意；准许",
+    "Her parents gave their consent."
+  ],
+  "conservative": [
+    "adj./n.",
+    "保守的；保守者",
+    "He holds conservative views on money."
+  ],
+  "conserve": [
+    "v.",
+    "保存；节约",
+    "We must conserve water in summer."
+  ],
+  "considerable": [
+    "adj.",
+    "相当大的；可观的",
+    "The project cost a considerable sum."
+  ],
+  "considerate": [
+    "adj.",
+    "体贴的；考虑周到的",
+    "It was considerate of you to call."
+  ],
+  "consolidate": [
+    "v.",
+    "巩固；合并",
+    "The team consolidated its lead."
+  ],
+  "constitute": [
+    "v.",
+    "构成；组成",
+    "Twelve months constitute a year."
+  ],
+  "contend": [
+    "v.",
+    "争夺；主张",
+    "Several teams contend for the cup."
+  ],
+  "contest": [
+    "n./v.",
+    "比赛；争夺",
+    "She won the singing contest."
+  ],
+  "continuous": [
+    "adj.",
+    "连续的；不间断的",
+    "We heard a continuous noise all night."
+  ],
+  "contrast": [
+    "n./v.",
+    "对比；对照",
+    "There is a sharp contrast in colours."
+  ],
+  "controversy": [
+    "n.",
+    "争议；争论",
+    "The new rule caused much controversy."
+  ],
+  "convenience": [
+    "n.",
+    "便利；方便",
+    "Please reply at your earliest convenience."
+  ],
+  "convention": [
+    "n.",
+    "惯例；大会；公约",
+    "It is a convention to shake hands."
+  ],
+  "coordinate": [
+    "v./n.",
+    "协调；坐标",
+    "She coordinates the work of the team."
+  ],
+  "corporation": [
+    "n.",
+    "公司；企业",
+    "He works for a large corporation."
+  ],
+  "corridor": [
+    "n.",
+    "走廊",
+    "The classroom is at the end of the corridor."
+  ],
+  "costly": [
+    "adj.",
+    "昂贵的；代价高的",
+    "Such mistakes can be very costly."
+  ],
+  "cottage": [
+    "n.",
+    "小屋；村舍",
+    "They spent the weekend in a cottage."
+  ],
+  "council": [
+    "n.",
+    "委员会；议会",
+    "The city council met on Monday."
+  ],
+  "counter": [
+    "n./v.",
+    "柜台；反对",
+    "Please pay at the counter."
+  ],
+  "county": [
+    "n.",
+    "县；郡",
+    "He grew up in a quiet county."
+  ],
+  "coupon": [
+    "n.",
+    "优惠券；票券",
+    "I used a coupon to buy the shoes."
+  ],
+  "coverage": [
+    "n.",
+    "新闻报道；覆盖面",
+    "The event got wide media coverage."
+  ],
+  "crack": [
+    "n./v.",
+    "裂缝；破裂",
+    "There is a crack in the wall."
+  ],
+  "craft": [
+    "n./v.",
+    "手艺；工艺",
+    "She learned the craft from her father."
+  ],
+  "crawl": [
+    "v.",
+    "爬行；缓慢行进",
+    "The baby began to crawl at nine months."
+  ],
+  "creation": [
+    "n.",
+    "创造；作品",
+    "The creation of this park took years."
+  ],
+  "creature": [
+    "n.",
+    "生物；动物",
+    "A small creature ran across the path."
+  ],
+  "crew": [
+    "n.",
+    "全体船员；机组人员",
+    "The crew welcomed all the passengers."
+  ],
+  "critic": [
+    "n.",
+    "批评家；评论家",
+    "The critic praised her new novel."
+  ],
+  "criticise": [
+    "v.",
+    "批评；指责",
+    "Don't criticise others without cause."
+  ],
+  "cross": [
+    "v./n.",
+    "穿过；十字形",
+    "Look both ways before you cross."
+  ],
+  "crown": [
+    "n.",
+    "王冠；顶部",
+    "The queen wore a golden crown."
+  ],
+  "crystal": [
+    "n.",
+    "水晶；晶体",
+    "The water was as clear as crystal."
+  ],
+  "cultural": [
+    "adj.",
+    "文化的",
+    "The city has rich cultural life."
+  ],
+  "currency": [
+    "n.",
+    "货币；通货",
+    "What is the currency of Japan?"
+  ],
+  "current": [
+    "adj./n.",
+    "当前的；水流；电流",
+    "The current situation is difficult."
+  ],
+  "curriculum": [
+    "n.",
+    "课程；课程体系",
+    "Maths is part of the school curriculum."
+  ],
+  "curse": [
+    "n./v.",
+    "诅咒；咒骂",
+    "He cursed loudly when he fell."
+  ],
+  "cyberspace": [
+    "n.",
+    "网络空间",
+    "Young people meet friends in cyberspace."
+  ],
+  "dairy": [
+    "n./adj.",
+    "奶制品；乳品厂",
+    "This farm sells fresh dairy products."
+  ],
+  "damp": [
+    "adj.",
+    "潮湿的",
+    "The room felt cold and damp."
+  ],
+  "dash": [
+    "v./n.",
+    "猛冲；飞奔",
+    "She dashed to catch the last bus."
+  ],
+  "dawn": [
+    "n.",
+    "黎明；开端",
+    "We left at dawn to avoid traffic."
+  ],
+  "deadly": [
+    "adj./adv.",
+    "致命的；极其",
+    "This snake has a deadly bite."
+  ],
+  "deaf": [
+    "adj.",
+    "聋的",
+    "He has been deaf since birth."
+  ],
+  "dean": [
+    "n.",
+    "院长；系主任",
+    "The dean gave a short speech."
+  ],
+  "decay": [
+    "v./n.",
+    "腐烂；衰退",
+    "Sugar can cause tooth decay."
+  ],
+  "decelerate": [
+    "v.",
+    "减速",
+    "The train began to decelerate slowly."
+  ],
+  "decent": [
+    "adj.",
+    "体面的；像样的",
+    "He earns a decent salary."
+  ],
+  "declare": [
+    "v.",
+    "宣布；申报",
+    "The government declared a holiday."
+  ],
+  "deed": [
+    "n.",
+    "行为；事迹",
+    "Helping the old is a good deed."
+  ],
+  "deem": [
+    "v.",
+    "认为；视为",
+    "The plan was deemed too risky."
+  ],
+  "defect": [
+    "n.",
+    "缺陷；缺点",
+    "The car was returned because of a defect."
+  ],
+  "deficit": [
+    "n.",
+    "赤字；亏空",
+    "The country has a large trade deficit."
+  ],
+  "definite": [
+    "adj.",
+    "明确的；肯定的",
+    "We need a definite answer today."
+  ],
+  "defy": [
+    "v.",
+    "违抗；藐视",
+    "They defy the rules openly."
+  ],
+  "delegate": [
+    "n./v.",
+    "代表；委派",
+    "Each country sent two delegates."
+  ],
+  "delete": [
+    "v.",
+    "删除",
+    "Please delete that old file."
+  ],
+  "delicate": [
+    "adj.",
+    "精致的；脆弱的",
+    "She wore a delicate silk dress."
+  ],
+  "demo": [
+    "n.",
+    "演示；示威",
+    "They gave a demo of the new app."
+  ],
+  "dentist": [
+    "n.",
+    "牙医",
+    "I see the dentist twice a year."
+  ],
+  "depart": [
+    "v.",
+    "离开；出发",
+    "The train will depart at nine."
+  ],
+  "department": [
+    "n.",
+    "部门；系",
+    "She works in the sales department."
+  ],
+  "depress": [
+    "v.",
+    "使沮丧；压低",
+    "Rainy days always depress me."
+  ],
+  "deprive": [
+    "v.",
+    "剥夺；使丧失",
+    "War deprived them of their homes."
+  ],
+  "deputy": [
+    "n.",
+    "副手；代理人",
+    "The deputy spoke for the manager."
+  ],
+  "derive": [
+    "v.",
+    "获得；源自",
+    "This word derives from Latin."
+  ],
+  "descend": [
+    "v.",
+    "下降；下来",
+    "We descended the hill slowly."
+  ],
+  "describe": [
+    "v.",
+    "描述；形容",
+    "Can you describe the man you saw?"
+  ],
+  "desert": [
+    "n./v.",
+    "沙漠；抛弃",
+    "The desert is hot during the day."
+  ],
+  "deserve": [
+    "v.",
+    "值得；应得",
+    "After this work, you deserve a rest."
+  ],
+  "desperate": [
+    "adj.",
+    "绝望的；拼命的",
+    "He was desperate for a job."
+  ],
+  "device": [
+    "n.",
+    "装置；设备",
+    "This device saves a lot of power."
+  ],
+  "devise": [
+    "v.",
+    "设计；想出",
+    "They devised a new way to save water."
+  ],
+  "diabetes": [
+    "n.",
+    "糖尿病",
+    "My uncle has suffered from diabetes for years."
+  ],
+  "diagnose": [
+    "v.",
+    "诊断",
+    "The doctor diagnosed her illness quickly."
+  ],
+  "dialect": [
+    "n.",
+    "方言",
+    "He speaks a local dialect at home."
+  ],
+  "dictate": [
+    "v.",
+    "口述；决定",
+    "The teacher dictated a short text."
+  ],
+  "dictionary": [
+    "n.",
+    "词典",
+    "Look the word up in your dictionary."
+  ],
+  "diet": [
+    "n.",
+    "饮食；节食",
+    "She is on a healthy diet."
+  ],
+  "difference": [
+    "n.",
+    "差别；不同",
+    "There is a big difference between them."
+  ],
+  "digit": [
+    "n.",
+    "数字；手指",
+    "Please type the last four digits."
+  ],
+  "dignity": [
+    "n.",
+    "尊严；庄重",
+    "Every person should be treated with dignity."
+  ],
+  "diligent": [
+    "adj.",
+    "勤奋的",
+    "She is a diligent and honest student."
+  ],
+  "dim": [
+    "adj./v.",
+    "昏暗的；使变暗",
+    "The light in the room was dim."
+  ],
+  "dimension": [
+    "n.",
+    "尺寸；方面",
+    "Measure every dimension of the box."
+  ]
+}

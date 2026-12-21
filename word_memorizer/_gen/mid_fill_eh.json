@@ -1,0 +1,1567 @@
+{
+  "eager": [
+    "adj.",
+    "渴望的；热切的",
+    "She is eager to learn."
+  ],
+  "ear": [
+    "n.",
+    "耳朵；听力",
+    "He whispered in my ear."
+  ],
+  "early": [
+    "adj./adv.",
+    "早的；早期的；提早",
+    "I get up early every day."
+  ],
+  "earn": [
+    "v.",
+    "赚得；挣得；获得",
+    "She earns a good salary."
+  ],
+  "earthquake": [
+    "n.",
+    "地震",
+    "The earthquake destroyed many houses."
+  ],
+  "easily": [
+    "adv.",
+    "容易地；轻易地",
+    "He passed the exam easily."
+  ],
+  "east": [
+    "n./adj.",
+    "东方；东方的",
+    "The sun rises in the east."
+  ],
+  "easy": [
+    "adj.",
+    "容易的；舒适的",
+    "This question is very easy."
+  ],
+  "eat": [
+    "v.",
+    "吃；进食",
+    "We eat lunch at noon."
+  ],
+  "economic": [
+    "adj.",
+    "经济的；经济上的",
+    "The country faces economic problems."
+  ],
+  "education": [
+    "n.",
+    "教育；培养",
+    "Every child deserves a good education."
+  ],
+  "effect": [
+    "n.",
+    "影响；效果；作用",
+    "Noise has a bad effect on health."
+  ],
+  "effort": [
+    "n.",
+    "努力；尽力",
+    "He made great efforts to improve."
+  ],
+  "either": [
+    "adv./conj.",
+    "也（不）；或者",
+    "You can take either road."
+  ],
+  "elderly": [
+    "adj.",
+    "年长的；上了年纪的",
+    "He often visits elderly neighbours."
+  ],
+  "elect": [
+    "v.",
+    "选举；选出",
+    "They elected a new president."
+  ],
+  "electric": [
+    "adj.",
+    "电的；用电的",
+    "She bought an electric kettle."
+  ],
+  "electricity": [
+    "n.",
+    "电；电力",
+    "We use electricity to light our homes."
+  ],
+  "electronic": [
+    "adj.",
+    "电子的",
+    "Electronic devices are very popular now."
+  ],
+  "element": [
+    "n.",
+    "元素；要素；成分",
+    "Trust is a key element of friendship."
+  ],
+  "elsewhere": [
+    "adv.",
+    "在别处；去别处",
+    "If not here, look elsewhere."
+  ],
+  "emergency": [
+    "n.",
+    "紧急情况；突发事件",
+    "Call this number in an emergency."
+  ],
+  "emotional": [
+    "adj.",
+    "情感的；情绪激动的",
+    "She gave an emotional speech."
+  ],
+  "empty": [
+    "adj.",
+    "空的；空洞的",
+    "The room was completely empty."
+  ],
+  "end": [
+    "n./v.",
+    "结束；末端；终止",
+    "The film ends at nine."
+  ],
+  "enemy": [
+    "n.",
+    "敌人；仇敌",
+    "They finally defeated the enemy."
+  ],
+  "energy": [
+    "n.",
+    "能量；精力；能源",
+    "Solar energy is clean and cheap."
+  ],
+  "engineer": [
+    "n.",
+    "工程师",
+    "My brother works as an engineer."
+  ],
+  "enough": [
+    "adj./adv.",
+    "足够的；充分地",
+    "We have enough food for everyone."
+  ],
+  "ensure": [
+    "v.",
+    "确保；保证",
+    "Please ensure the door is locked."
+  ],
+  "entertain": [
+    "v.",
+    "使快乐；招待",
+    "They entertain guests at home."
+  ],
+  "enthusiasm": [
+    "n.",
+    "热情；热忱",
+    "She showed great enthusiasm for music."
+  ],
+  "entrance": [
+    "n.",
+    "入口；进入；入学",
+    "Wait for me at the entrance."
+  ],
+  "environment": [
+    "n.",
+    "环境；周围状况",
+    "We should protect the environment."
+  ],
+  "envy": [
+    "v./n.",
+    "羡慕；嫉妒",
+    "I envy her good luck."
+  ],
+  "equal": [
+    "adj./n.",
+    "相等的；平等的；同等的人",
+    "All men are created equal."
+  ],
+  "equipment": [
+    "n.",
+    "设备；装备",
+    "The lab needs new equipment."
+  ],
+  "era": [
+    "n.",
+    "时代；纪元",
+    "We live in a digital era."
+  ],
+  "error": [
+    "n.",
+    "错误；差错",
+    "There is an error in your report."
+  ],
+  "escape": [
+    "v./n.",
+    "逃跑；逃避；逃脱",
+    "The bird escaped from its cage."
+  ],
+  "especially": [
+    "adv.",
+    "尤其；特别",
+    "I like fruit, especially apples."
+  ],
+  "essay": [
+    "n.",
+    "文章；散文；论文",
+    "He wrote an essay about climate."
+  ],
+  "essential": [
+    "adj.",
+    "必要的；本质的",
+    "Water is essential for life."
+  ],
+  "establish": [
+    "v.",
+    "建立；确立",
+    "They established a new school."
+  ],
+  "esteem": [
+    "n./v.",
+    "尊敬；尊重",
+    "She is held in great esteem."
+  ],
+  "evening": [
+    "n.",
+    "傍晚；晚上",
+    "We had dinner last evening."
+  ],
+  "event": [
+    "n.",
+    "事件；大事；比赛项目",
+    "The event attracted many visitors."
+  ],
+  "eventually": [
+    "adv.",
+    "最终；终于",
+    "He eventually agreed with us."
+  ],
+  "every": [
+    "adj.",
+    "每一个；每个",
+    "She reads every morning."
+  ],
+  "exact": [
+    "adj.",
+    "精确的；确切的",
+    "Please give me the exact time."
+  ],
+  "exception": [
+    "n.",
+    "例外；除外",
+    "Everyone was late, without exception."
+  ],
+  "excited": [
+    "adj.",
+    "兴奋的；激动的",
+    "The children were very excited."
+  ],
+  "exciting": [
+    "adj.",
+    "令人兴奋的",
+    "It was an exciting football match."
+  ],
+  "excuse": [
+    "n./v.",
+    "借口；原谅",
+    "Please excuse me for being late."
+  ],
+  "execute": [
+    "v.",
+    "执行；实施；处死",
+    "They executed the plan carefully."
+  ],
+  "exercise": [
+    "n./v.",
+    "锻炼；练习；行使",
+    "Regular exercise keeps you healthy."
+  ],
+  "exhibition": [
+    "n.",
+    "展览；展览会",
+    "We visited an art exhibition."
+  ],
+  "exist": [
+    "v.",
+    "存在；生存",
+    "Dinosaurs no longer exist."
+  ],
+  "exit": [
+    "n./v.",
+    "出口；离开",
+    "Please leave by the exit."
+  ],
+  "expensive": [
+    "adj.",
+    "昂贵的",
+    "That car is too expensive."
+  ],
+  "expert": [
+    "n./adj.",
+    "专家；熟练的",
+    "She is an expert in law."
+  ],
+  "explode": [
+    "v.",
+    "爆炸；爆发",
+    "The bomb exploded in the street."
+  ],
+  "export": [
+    "v./n.",
+    "出口；输出",
+    "The country exports rice."
+  ],
+  "express": [
+    "v./adj.",
+    "表达；表示；快速的",
+    "He cannot express his feelings."
+  ],
+  "expression": [
+    "n.",
+    "表达；词语；表情",
+    "Her expression showed surprise."
+  ],
+  "extra": [
+    "adj./n.",
+    "额外的；额外的东西",
+    "We need extra time."
+  ],
+  "extraordinary": [
+    "adj.",
+    "非凡的；特别的",
+    "She has extraordinary talent."
+  ],
+  "extreme": [
+    "adj./n.",
+    "极端的；极端",
+    "The weather is extremely cold."
+  ],
+  "face": [
+    "n./v.",
+    "脸；面对",
+    "We must face these problems."
+  ],
+  "fact": [
+    "n.",
+    "事实；实际",
+    "In fact, she was right."
+  ],
+  "factory": [
+    "n.",
+    "工厂",
+    "My father works in a factory."
+  ],
+  "fail": [
+    "v.",
+    "失败；不及格",
+    "He failed the driving test."
+  ],
+  "fair": [
+    "adj./n.",
+    "公平的；集市",
+    "The game was not fair."
+  ],
+  "faith": [
+    "n.",
+    "信任；信仰",
+    "I have faith in you."
+  ],
+  "fall": [
+    "v./n.",
+    "落下；跌倒；秋天",
+    "Leaves fall in autumn."
+  ],
+  "false": [
+    "adj.",
+    "错误的；虚假的",
+    "The news turned out false."
+  ],
+  "familiar": [
+    "adj.",
+    "熟悉的；常见的",
+    "Her face looks familiar to me."
+  ],
+  "famous": [
+    "adj.",
+    "著名的；出名的",
+    "This city is famous for tea."
+  ],
+  "fancy": [
+    "v./adj.",
+    "想象；想要；花哨的",
+    "I fancy a cup of tea."
+  ],
+  "far": [
+    "adv./adj.",
+    "远；远的；很",
+    "How far is the station?"
+  ],
+  "farm": [
+    "n./v.",
+    "农场；耕种",
+    "They grow rice on the farm."
+  ],
+  "fashion": [
+    "n.",
+    "时尚；方式",
+    "Fashion changes very quickly."
+  ],
+  "fast": [
+    "adj./adv.",
+    "快的；迅速地",
+    "He runs very fast."
+  ],
+  "fat": [
+    "adj./n.",
+    "胖的；脂肪",
+    "Too much fat is unhealthy."
+  ],
+  "fault": [
+    "n.",
+    "过错；缺点；故障",
+    "It is my fault, not yours."
+  ],
+  "favour": [
+    "n./v.",
+    "恩惠；帮忙；赞同",
+    "Could you do me a favour?"
+  ],
+  "fear": [
+    "n./v.",
+    "害怕；恐惧",
+    "She has a fear of heights."
+  ],
+  "feel": [
+    "v.",
+    "感觉；觉得；摸",
+    "I feel much better today."
+  ],
+  "fellow": [
+    "n./adj.",
+    "家伙；同伴；同伴的",
+    "He is a friendly fellow."
+  ],
+  "female": [
+    "adj./n.",
+    "女性的；雌性的；女性",
+    "Half of the students are female."
+  ],
+  "fence": [
+    "n.",
+    "栅栏；篱笆",
+    "The dog jumped over the fence."
+  ],
+  "festival": [
+    "n.",
+    "节日；节",
+    "We celebrate the spring festival."
+  ],
+  "fetch": [
+    "v.",
+    "取来；拿来",
+    "Please fetch me a chair."
+  ],
+  "fever": [
+    "n.",
+    "发烧；热度",
+    "The child has a high fever."
+  ],
+  "few": [
+    "adj./pron.",
+    "很少的；少数",
+    "Few people came to the party."
+  ],
+  "field": [
+    "n.",
+    "田地；领域；场地",
+    "She works in the medical field."
+  ],
+  "fight": [
+    "v./n.",
+    "打架；战斗；斗争",
+    "They fight for their rights."
+  ],
+  "figure": [
+    "n./v.",
+    "数字；人物；认为",
+    "The figure looks too high."
+  ],
+  "file": [
+    "n./v.",
+    "文件；档案；归档",
+    "Please save the file first."
+  ],
+  "fill": [
+    "v.",
+    "装满；填满",
+    "Fill the glass with water."
+  ],
+  "film": [
+    "n./v.",
+    "电影；胶片；拍摄",
+    "We watched a funny film."
+  ],
+  "final": [
+    "adj./n.",
+    "最后的；决赛",
+    "This is my final answer."
+  ],
+  "finally": [
+    "adv.",
+    "最后；终于",
+    "Finally, we reached the top."
+  ],
+  "find": [
+    "v.",
+    "找到；发现；觉得",
+    "I cannot find my keys."
+  ],
+  "fine": [
+    "adj./n.",
+    "好的；晴朗的；罚款",
+    "He paid a small fine."
+  ],
+  "finger": [
+    "n.",
+    "手指",
+    "She cut her finger while cooking."
+  ],
+  "finish": [
+    "v./n.",
+    "完成；结束；结尾",
+    "I finished my homework at eight."
+  ],
+  "fire": [
+    "n./v.",
+    "火；火灾；解雇",
+    "They put out the fire quickly."
+  ],
+  "firm": [
+    "adj./n.",
+    "坚定的；公司；商行",
+    "She works for a law firm."
+  ],
+  "fit": [
+    "v./adj.",
+    "适合；合身；健康的",
+    "These shoes fit me well."
+  ],
+  "fix": [
+    "v.",
+    "修理；固定；确定",
+    "Can you fix my bike?"
+  ],
+  "flag": [
+    "n.",
+    "旗；旗帜",
+    "The flag is red and yellow."
+  ],
+  "flash": [
+    "v./n.",
+    "闪光；闪过",
+    "A light flashed in the dark."
+  ],
+  "flat": [
+    "adj./n.",
+    "平的；单调的；公寓",
+    "They live in a small flat."
+  ],
+  "float": [
+    "v.",
+    "漂浮；浮动",
+    "Wood floats on water."
+  ],
+  "floor": [
+    "n.",
+    "地板；楼层",
+    "The baby is on the floor."
+  ],
+  "flower": [
+    "n.",
+    "花；花卉",
+    "She planted flowers in the garden."
+  ],
+  "fly": [
+    "v./n.",
+    "飞；飞行；苍蝇",
+    "Birds fly south in winter."
+  ],
+  "fog": [
+    "n.",
+    "雾",
+    "Thick fog covered the road."
+  ],
+  "fold": [
+    "v.",
+    "折叠；对折",
+    "Fold the paper in half."
+  ],
+  "follow": [
+    "v.",
+    "跟随；遵循；理解",
+    "Please follow the rules."
+  ],
+  "food": [
+    "n.",
+    "食物；食品",
+    "We bought food for the trip."
+  ],
+  "fool": [
+    "n./v.",
+    "傻瓜；愚弄",
+    "Do not make a fool of me."
+  ],
+  "foolish": [
+    "adj.",
+    "愚蠢的；傻的",
+    "It was a foolish decision."
+  ],
+  "force": [
+    "n./v.",
+    "力量；强迫；武力",
+    "They forced him to leave."
+  ],
+  "foreign": [
+    "adj.",
+    "外国的；陌生的",
+    "She speaks two foreign languages."
+  ],
+  "forest": [
+    "n.",
+    "森林",
+    "Many animals live in the forest."
+  ],
+  "forget": [
+    "v.",
+    "忘记；遗忘",
+    "Do not forget to call me."
+  ],
+  "forgive": [
+    "v.",
+    "原谅；宽恕",
+    "Please forgive me for my mistake."
+  ],
+  "form": [
+    "n./v.",
+    "形式；表格；形成",
+    "Please fill in this form."
+  ],
+  "former": [
+    "adj.",
+    "以前的；前者的",
+    "She met her former teacher."
+  ],
+  "fortune": [
+    "n.",
+    "财富；运气；命运",
+    "He made a fortune in trade."
+  ],
+  "forward": [
+    "adv./adj.",
+    "向前；向前的",
+    "Step forward, please."
+  ],
+  "found": [
+    "v.",
+    "建立；创办",
+    "They founded a new company."
+  ],
+  "freedom": [
+    "n.",
+    "自由；自主",
+    "Everyone wants freedom and peace."
+  ],
+  "freeze": [
+    "v.",
+    "结冰；冻僵；冻结",
+    "Water freezes at zero degrees."
+  ],
+  "frequent": [
+    "adj.",
+    "频繁的；经常的",
+    "He is a frequent visitor here."
+  ],
+  "fresh": [
+    "adj.",
+    "新鲜的；清新的",
+    "We bought fresh vegetables."
+  ],
+  "friend": [
+    "n.",
+    "朋友",
+    "She is my best friend."
+  ],
+  "friendly": [
+    "adj.",
+    "友好的；亲切的",
+    "The people here are friendly."
+  ],
+  "frighten": [
+    "v.",
+    "使害怕；吓唬",
+    "The loud noise frightened the baby."
+  ],
+  "front": [
+    "n./adj.",
+    "前面；前部；前面的",
+    "Park in front of the building."
+  ],
+  "fruit": [
+    "n.",
+    "水果；成果",
+    "Eat more fresh fruit."
+  ],
+  "fuel": [
+    "n./v.",
+    "燃料；加燃料",
+    "The car is low on fuel."
+  ],
+  "fully": [
+    "adv.",
+    "完全地；充分地",
+    "I fully agree with you."
+  ],
+  "fun": [
+    "n./adj.",
+    "乐趣；有趣的",
+    "We had a lot of fun."
+  ],
+  "funny": [
+    "adj.",
+    "有趣的；好笑的",
+    "He told a funny story."
+  ],
+  "furniture": [
+    "n.",
+    "家具",
+    "They bought new furniture."
+  ],
+  "further": [
+    "adv./adj.",
+    "更远地；进一步的",
+    "We need further information."
+  ],
+  "future": [
+    "n./adj.",
+    "未来；将来的",
+    "Nobody knows the future."
+  ],
+  "gain": [
+    "v./n.",
+    "获得；增加；收益",
+    "She gained a lot from the trip."
+  ],
+  "game": [
+    "n.",
+    "游戏；比赛",
+    "Let us play a game."
+  ],
+  "garage": [
+    "n.",
+    "车库；修车厂",
+    "The car is in the garage."
+  ],
+  "garbage": [
+    "n.",
+    "垃圾；废物",
+    "Please take out the garbage."
+  ],
+  "garden": [
+    "n.",
+    "花园；菜园",
+    "She grows roses in the garden."
+  ],
+  "gather": [
+    "v.",
+    "聚集；收集",
+    "People gathered in the square."
+  ],
+  "general": [
+    "adj./n.",
+    "总的；普遍的；将军",
+    "In general, prices are rising."
+  ],
+  "generation": [
+    "n.",
+    "一代；一代人；产生",
+    "The younger generation loves music."
+  ],
+  "generous": [
+    "adj.",
+    "慷慨的；大方的",
+    "He is generous with his time."
+  ],
+  "gentle": [
+    "adj.",
+    "温柔的；轻柔的",
+    "She has a gentle voice."
+  ],
+  "gesture": [
+    "n.",
+    "手势；姿态；表示",
+    "He made a friendly gesture."
+  ],
+  "giant": [
+    "adj./n.",
+    "巨大的；巨人",
+    "A giant tree stands there."
+  ],
+  "gift": [
+    "n.",
+    "礼物；天赋",
+    "This bag is a birthday gift."
+  ],
+  "girl": [
+    "n.",
+    "女孩；姑娘",
+    "The little girl is singing."
+  ],
+  "give": [
+    "v.",
+    "给；提供；举办",
+    "Please give me a pen."
+  ],
+  "glad": [
+    "adj.",
+    "高兴的；乐意的",
+    "I am glad to see you."
+  ],
+  "glance": [
+    "v./n.",
+    "瞥一眼；一瞥",
+    "She glanced at the clock."
+  ],
+  "glass": [
+    "n.",
+    "玻璃；玻璃杯；眼镜",
+    "He broke a glass by accident."
+  ],
+  "global": [
+    "adj.",
+    "全球的；全面的",
+    "Global warming is a serious issue."
+  ],
+  "goal": [
+    "n.",
+    "目标；球门；得分",
+    "Her goal is to become a doctor."
+  ],
+  "gold": [
+    "n./adj.",
+    "金；黄金；金的",
+    "The ring is made of gold."
+  ],
+  "golden": [
+    "adj.",
+    "金色的；金黄色的",
+    "The sun set in a golden sky."
+  ],
+  "good": [
+    "adj.",
+    "好的；善良的；擅长的",
+    "She is good at maths."
+  ],
+  "goodbye": [
+    "int.",
+    "再见",
+    "He waved goodbye at the door."
+  ],
+  "goods": [
+    "n.",
+    "货物；商品",
+    "The goods arrived on time."
+  ],
+  "govern": [
+    "v.",
+    "统治；管理；支配",
+    "They govern the country well."
+  ],
+  "government": [
+    "n.",
+    "政府；管理",
+    "The government built a new hospital."
+  ],
+  "gradually": [
+    "adv.",
+    "逐渐地；逐步地",
+    "His health gradually improved."
+  ],
+  "graduate": [
+    "v./n.",
+    "毕业；毕业生",
+    "She will graduate next year."
+  ],
+  "grain": [
+    "n.",
+    "谷物；颗粒",
+    "Farmers store grain in autumn."
+  ],
+  "grandfather": [
+    "n.",
+    "祖父；外祖父",
+    "My grandfather is eighty years old."
+  ],
+  "grandmother": [
+    "n.",
+    "祖母；外祖母",
+    "My grandmother tells us stories."
+  ],
+  "grass": [
+    "n.",
+    "草；草地",
+    "The children played on the grass."
+  ],
+  "grateful": [
+    "adj.",
+    "感激的；感谢的",
+    "I am grateful for your help."
+  ],
+  "great": [
+    "adj.",
+    "伟大的；很大的；很好的",
+    "He is a great writer."
+  ],
+  "greet": [
+    "v.",
+    "问候；迎接",
+    "She greeted us with a smile."
+  ],
+  "grey": [
+    "adj./n.",
+    "灰色的；灰色",
+    "He wore a grey coat."
+  ],
+  "ground": [
+    "n.",
+    "地面；场地；理由",
+    "The leaves lay on the ground."
+  ],
+  "group": [
+    "n./v.",
+    "小组；团体；分组",
+    "They work in small groups."
+  ],
+  "grow": [
+    "v.",
+    "生长；成长；种植",
+    "These trees grow very fast."
+  ],
+  "guard": [
+    "n./v.",
+    "警卫；守卫；保护",
+    "A guard stood at the gate."
+  ],
+  "guess": [
+    "v./n.",
+    "猜测；猜",
+    "Can you guess the answer?"
+  ],
+  "guest": [
+    "n.",
+    "客人；宾客",
+    "We have guests for dinner."
+  ],
+  "guide": [
+    "n./v.",
+    "导游；指南；引导",
+    "A guide showed us the museum."
+  ],
+  "guilty": [
+    "adj.",
+    "内疚的；有罪的",
+    "He felt guilty about it."
+  ],
+  "gun": [
+    "n.",
+    "枪；炮",
+    "The police found a gun."
+  ],
+  "carriage": [
+    "n.",
+    "马车；车厢",
+    "We sat in the first carriage."
+  ],
+  "castle": [
+    "n.",
+    "城堡",
+    "The old castle stands on a hill."
+  ],
+  "cause": [
+    "n./v.",
+    "原因；引起；导致",
+    "Smoking can cause cancer."
+  ],
+  "chain": [
+    "n.",
+    "链条；连锁店；一连串",
+    "He borrowed a bike chain."
+  ],
+  "challenge": [
+    "n./v.",
+    "挑战；质疑",
+    "This job is a real challenge."
+  ],
+  "chamber": [
+    "n.",
+    "房间；室；议院",
+    "They met in a small chamber."
+  ],
+  "channel": [
+    "n.",
+    "频道；渠道；海峡",
+    "Change the channel, please."
+  ],
+  "charity": [
+    "n.",
+    "慈善；慈善机构",
+    "She gave money to charity."
+  ],
+  "chase": [
+    "v./n.",
+    "追逐；追赶",
+    "The dog chased the cat."
+  ],
+  "cheap": [
+    "adj.",
+    "便宜的；廉价的",
+    "These shoes were very cheap."
+  ],
+  "chest": [
+    "n.",
+    "胸部；箱子",
+    "He has a pain in his chest."
+  ],
+  "chicken": [
+    "n.",
+    "鸡；鸡肉；胆小鬼",
+    "We had chicken for dinner."
+  ],
+  "chief": [
+    "adj./n.",
+    "主要的；首领",
+    "He is the chief engineer."
+  ],
+  "chip": [
+    "n.",
+    "薯片；芯片；碎片",
+    "This computer has a fast chip."
+  ],
+  "chocolate": [
+    "n.",
+    "巧克力",
+    "She loves dark chocolate."
+  ],
+  "cinema": [
+    "n.",
+    "电影院；电影",
+    "We went to the cinema."
+  ],
+  "circle": [
+    "n./v.",
+    "圆圈；圈子；环绕",
+    "We sat in a circle."
+  ],
+  "civil": [
+    "adj.",
+    "公民的；民事的；文明的",
+    "They talked in a civil way."
+  ],
+  "claim": [
+    "v./n.",
+    "声称；索取；主张",
+    "She claims to know him."
+  ],
+  "class": [
+    "n.",
+    "班级；课；阶级",
+    "Our class starts at nine."
+  ],
+  "classroom": [
+    "n.",
+    "教室",
+    "The classroom is bright and clean."
+  ],
+  "clean": [
+    "adj./v.",
+    "干净的；清洁；打扫",
+    "Please clean the kitchen."
+  ],
+  "clerk": [
+    "n.",
+    "职员；办事员",
+    "The clerk helped me quickly."
+  ],
+  "climate": [
+    "n.",
+    "气候；气氛",
+    "This area has a mild climate."
+  ],
+  "clock": [
+    "n.",
+    "钟；时钟",
+    "The clock on the wall stopped."
+  ],
+  "clothes": [
+    "n.",
+    "衣服；服装",
+    "She bought some new clothes."
+  ],
+  "club": [
+    "n.",
+    "俱乐部；社团；棍棒",
+    "He joined a chess club."
+  ],
+  "clue": [
+    "n.",
+    "线索；提示",
+    "The police found an important clue."
+  ],
+  "coach": [
+    "n./v.",
+    "教练；长途汽车；训练",
+    "Our coach is very patient."
+  ],
+  "coal": [
+    "n.",
+    "煤；煤块",
+    "The factory still burns coal."
+  ],
+  "coast": [
+    "n.",
+    "海岸；海滨",
+    "They live on the south coast."
+  ],
+  "coffee": [
+    "n.",
+    "咖啡",
+    "I drink coffee every morning."
+  ],
+  "collection": [
+    "n.",
+    "收藏品；收集；募捐",
+    "He has a large stamp collection."
+  ],
+  "column": [
+    "n.",
+    "柱；专栏；列",
+    "She writes a weekly column."
+  ],
+  "comfort": [
+    "n./v.",
+    "舒适；安慰",
+    "She comforted the crying child."
+  ],
+  "common": [
+    "adj.",
+    "共同的；常见的；普通的",
+    "It is a common mistake."
+  ],
+  "company": [
+    "n.",
+    "公司；陪伴；同伴",
+    "He works for a small company."
+  ],
+  "complicated": [
+    "adj.",
+    "复杂的；难懂的",
+    "This problem is too complicated."
+  ],
+  "concert": [
+    "n.",
+    "音乐会；演唱会",
+    "We went to a piano concert."
+  ],
+  "condition": [
+    "n.",
+    "条件；状况；病情",
+    "The car is in good condition."
+  ],
+  "conference": [
+    "n.",
+    "会议；讨论会",
+    "The conference starts tomorrow."
+  ],
+  "confidence": [
+    "n.",
+    "信心；信任",
+    "She has confidence in herself."
+  ],
+  "congress": [
+    "n.",
+    "国会；代表大会",
+    "The bill passed congress easily."
+  ],
+  "connect": [
+    "v.",
+    "连接；联系；接通",
+    "Connect the printer to the computer."
+  ],
+  "conquer": [
+    "v.",
+    "征服；战胜；克服",
+    "He conquered his fear of speech."
+  ],
+  "conscience": [
+    "n.",
+    "良心；良知",
+    "Her conscience troubled her."
+  ],
+  "constant": [
+    "adj.",
+    "不断的；不变的；恒定的",
+    "The machine makes constant noise."
+  ],
+  "construction": [
+    "n.",
+    "建造；建设；建筑物",
+    "A new bridge is under construction."
+  ],
+  "consumer": [
+    "n.",
+    "消费者；用户",
+    "Consumers want lower prices."
+  ],
+  "conversation": [
+    "n.",
+    "谈话；交谈",
+    "We had a long conversation."
+  ],
+  "convince": [
+    "v.",
+    "使确信；说服",
+    "He convinced me to join."
+  ],
+  "cook": [
+    "v./n.",
+    "烹调；厨师",
+    "My mother cooks dinner every day."
+  ],
+  "cool": [
+    "adj./v.",
+    "凉爽的；冷静的；冷却",
+    "The evening air felt cool."
+  ],
+  "correct": [
+    "adj./v.",
+    "正确的；改正",
+    "Please correct my mistakes."
+  ],
+  "cotton": [
+    "n.",
+    "棉花；棉布",
+    "This shirt is made of cotton."
+  ],
+  "courage": [
+    "n.",
+    "勇气；胆量",
+    "She showed great courage."
+  ],
+  "court": [
+    "n.",
+    "法庭；球场；宫廷",
+    "They played tennis on the court."
+  ],
+  "cream": [
+    "n.",
+    "奶油；霜；乳脂",
+    "She put cream on her hands."
+  ],
+  "crop": [
+    "n.",
+    "庄稼；收成",
+    "The weather ruined the crops."
+  ],
+  "cycle": [
+    "n./v.",
+    "循环；周期；骑自行车",
+    "We cycle to school every day."
+  ],
+  "habit": [
+    "n.",
+    "习惯；习性",
+    "Reading is a good habit."
+  ],
+  "hair": [
+    "n.",
+    "头发；毛发",
+    "She has long black hair."
+  ],
+  "half": [
+    "n./adj.",
+    "一半；半个的",
+    "Half of the students agreed."
+  ],
+  "hall": [
+    "n.",
+    "大厅；礼堂",
+    "They waited in the hall."
+  ],
+  "hammer": [
+    "n./v.",
+    "锤子；敲打",
+    "He hit the nail with a hammer."
+  ],
+  "hand": [
+    "n./v.",
+    "手；交付；递交",
+    "Please hand me the book."
+  ],
+  "handle": [
+    "v./n.",
+    "处理；操作；把手",
+    "She handled the problem well."
+  ],
+  "hang": [
+    "v.",
+    "悬挂；挂起",
+    "Hang your coat behind the door."
+  ],
+  "happen": [
+    "v.",
+    "发生；碰巧",
+    "What happened last night?"
+  ],
+  "happy": [
+    "adj.",
+    "快乐的；幸福的",
+    "The children look very happy."
+  ],
+  "harbour": [
+    "n.",
+    "港口；避风港",
+    "Many ships stay in the harbour."
+  ],
+  "hard": [
+    "adj./adv.",
+    "硬的；困难的；努力地",
+    "He works hard every day."
+  ],
+  "hardly": [
+    "adv.",
+    "几乎不；几乎没有",
+    "I hardly know him."
+  ],
+  "harm": [
+    "n./v.",
+    "伤害；损害",
+    "Smoking does harm to health."
+  ],
+  "hate": [
+    "v.",
+    "憎恨；讨厌",
+    "I hate waiting in long lines."
+  ],
+  "head": [
+    "n./v.",
+    "头；领导；前往",
+    "He shook his head slowly."
+  ],
+  "health": [
+    "n.",
+    "健康；卫生",
+    "Sleep is important for health."
+  ],
+  "hear": [
+    "v.",
+    "听见；听说",
+    "I can hear a bird."
+  ],
+  "heart": [
+    "n.",
+    "心脏；内心；中心",
+    "Her heart was beating fast."
+  ],
+  "heat": [
+    "n./v.",
+    "热；加热",
+    "Heat the soup for five minutes."
+  ],
+  "heavy": [
+    "adj.",
+    "重的；大量的",
+    "This box is too heavy."
+  ],
+  "height": [
+    "n.",
+    "高度；身高；高处",
+    "What is your height?"
+  ],
+  "hello": [
+    "int.",
+    "你好；喂",
+    "She said hello to me."
+  ],
+  "help": [
+    "v./n.",
+    "帮助；援助",
+    "Can you help me carry it?"
+  ],
+  "herb": [
+    "n.",
+    "草药；香草",
+    "She put fresh herbs in the soup."
+  ],
+  "hero": [
+    "n.",
+    "英雄；男主角",
+    "The firefighter is a real hero."
+  ],
+  "hide": [
+    "v.",
+    "躲藏；隐藏",
+    "The cat hid under the bed."
+  ],
+  "high": [
+    "adj./adv.",
+    "高的；高度地",
+    "The wall is two metres high."
+  ],
+  "hill": [
+    "n.",
+    "小山；山丘",
+    "Our house stands on a hill."
+  ],
+  "hire": [
+    "v.",
+    "雇用；租用",
+    "They hired a new teacher."
+  ],
+  "history": [
+    "n.",
+    "历史；历史学",
+    "He studies Chinese history."
+  ],
+  "hit": [
+    "v./n.",
+    "打；撞击；成功之作",
+    "The ball hit the window."
+  ],
+  "hobby": [
+    "n.",
+    "业余爱好",
+    "My hobby is taking photos."
+  ],
+  "hold": [
+    "v.",
+    "握住；举行；容纳",
+    "She holds a cup of tea."
+  ],
+  "hole": [
+    "n.",
+    "洞；孔；坑",
+    "There is a hole in my sock."
+  ],
+  "holiday": [
+    "n.",
+    "假日；假期",
+    "We went abroad on holiday."
+  ],
+  "home": [
+    "n./adv.",
+    "家；在家；回家",
+    "He goes home at six."
+  ],
+  "honest": [
+    "adj.",
+    "诚实的；正直的",
+    "He is an honest man."
+  ],
+  "honour": [
+    "n./v.",
+    "荣誉；尊敬",
+    "It is an honour to meet you."
+  ],
+  "hope": [
+    "v./n.",
+    "希望；期望",
+    "I hope you feel better soon."
+  ],
+  "horizon": [
+    "n.",
+    "地平线；眼界",
+    "The sun rose above the horizon."
+  ],
+  "horse": [
+    "n.",
+    "马",
+    "The horse ran across the field."
+  ],
+  "hospital": [
+    "n.",
+    "医院",
+    "She works in a large hospital."
+  ],
+  "hot": [
+    "adj.",
+    "热的；辣的；热门的",
+    "The tea is too hot."
+  ],
+  "hotel": [
+    "n.",
+    "旅馆；酒店",
+    "We stayed at a small hotel."
+  ],
+  "hour": [
+    "n.",
+    "小时；钟头",
+    "The trip took three hours."
+  ],
+  "house": [
+    "n.",
+    "房子；住宅",
+    "They bought a new house."
+  ],
+  "hug": [
+    "v./n.",
+    "拥抱",
+    "She hugged her mother goodbye."
+  ],
+  "huge": [
+    "adj.",
+    "巨大的；庞大的",
+    "A huge crowd waited outside."
+  ],
+  "human": [
+    "adj./n.",
+    "人的；人类",
+    "Human beings need clean water."
+  ],
+  "humour": [
+    "n.",
+    "幽默；幽默感",
+    "He has a good sense of humour."
+  ],
+  "hundred": [
+    "num.",
+    "百；一百",
+    "Over a hundred people came."
+  ],
+  "hunger": [
+    "n.",
+    "饥饿；渴望",
+    "Many people still suffer hunger."
+  ],
+  "hungry": [
+    "adj.",
+    "饥饿的；渴望的",
+    "I am hungry after the walk."
+  ],
+  "hurry": [
+    "v./n.",
+    "赶快；匆忙",
+    "Hurry up or we will be late."
+  ],
+  "hurt": [
+    "v./adj.",
+    "使受伤；疼痛；受伤的",
+    "My legs hurt after running."
+  ],
+  "husband": [
+    "n.",
+    "丈夫",
+    "Her husband is a doctor."
+  ]
+}

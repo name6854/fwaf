@@ -1,0 +1,832 @@
+{
+ "aboard": [
+  "adv./prep.",
+  "在船（或飞机、车）上；上船",
+  "Welcome aboard the new flight!"
+ ],
+ "abolish": [
+  "v.",
+  "废除；取消",
+  "The country abolished the old tax law."
+ ],
+ "above": [
+  "prep./adv.",
+  "在…上面；高于；上述的",
+  "The plane flew above the clouds."
+ ],
+ "abroad": [
+  "adv.",
+  "在国外；到国外",
+  "She studied abroad for two years."
+ ],
+ "absent": [
+  "adj.",
+  "缺席的；不在的；缺乏的",
+  "Three students were absent today."
+ ],
+ "abuse": [
+  "n./v.",
+  "滥用；虐待；辱骂",
+  "He was accused of drug abuse."
+ ],
+ "academy": [
+  "n.",
+  "学院；研究院；学会",
+  "She teaches at a music academy."
+ ],
+ "accent": [
+  "n.",
+  "口音；重音；强调",
+  "He speaks with a strong French accent."
+ ],
+ "accident": [
+  "n.",
+  "事故；意外；偶然的事",
+  "The car accident injured two people."
+ ],
+ "acclaim": [
+  "v./n.",
+  "称赞；欢呼；赞誉",
+  "Critics acclaimed her new novel."
+ ],
+ "accord": [
+  "n./v.",
+  "一致；符合；协议",
+  "His actions accord with his words."
+ ],
+ "accumulate": [
+  "v.",
+  "积累；积聚；堆积",
+  "Dust accumulated on the old desk."
+ ],
+ "action": [
+  "n.",
+  "行动；行为；作用",
+  "We must take action now."
+ ],
+ "active": [
+  "adj.",
+  "活跃的；积极的；主动的",
+  "She stays active by running daily."
+ ],
+ "actual": [
+  "adj.",
+  "实际的；真实的；现实的",
+  "The actual cost was much higher."
+ ],
+ "acute": [
+  "adj.",
+  "急性的；敏锐的；严重的",
+  "He suffers from acute pain."
+ ],
+ "addict": [
+  "n./v.",
+  "上瘾的人；使沉溺",
+  "He is a coffee addict."
+ ],
+ "addition": [
+  "n.",
+  "增加；添加；加法",
+  "In addition, we need more time."
+ ],
+ "address": [
+  "n./v.",
+  "地址；演讲；处理；向…讲话",
+  "Please write your address here."
+ ],
+ "administrator": [
+  "n.",
+  "管理者；行政人员",
+  "She works as a university administrator."
+ ],
+ "adolescent": [
+  "adj./n.",
+  "青春期的；青少年",
+  "Adolescent boys often have big appetites."
+ ],
+ "adore": [
+  "v.",
+  "崇拜；热爱；十分喜欢",
+  "Children adore their new teacher."
+ ],
+ "advocate": [
+  "v./n.",
+  "提倡；主张；拥护者",
+  "Many doctors advocate a healthy diet."
+ ],
+ "affirm": [
+  "v.",
+  "肯定；断言；证实",
+  "She affirmed her support for the plan."
+ ],
+ "agent": [
+  "n.",
+  "代理人；经纪人；动因",
+  "Our agent booked a hotel room."
+ ],
+ "aggressive": [
+  "adj.",
+  "侵略性的；好斗的；有闯劲的",
+  "The dog became aggressive near food."
+ ],
+ "agriculture": [
+  "n.",
+  "农业；农艺",
+  "Agriculture is important to this region."
+ ],
+ "ahead": [
+  "adv.",
+  "在前面；向前；提前",
+  "The road ahead was blocked."
+ ],
+ "air conditioning": [
+  "n.",
+  "空调；空气调节",
+  "Please turn on the air conditioning."
+ ],
+ "aircraft": [
+  "n.",
+  "飞机；航空器",
+  "The aircraft landed safely at noon."
+ ],
+ "airline": [
+  "n.",
+  "航空公司",
+  "Which airline are you flying with?"
+ ],
+ "airplane": [
+  "n.",
+  "飞机",
+  "The airplane took off on time."
+ ],
+ "airport": [
+  "n.",
+  "机场；航空站",
+  "We arrived at the airport early."
+ ],
+ "aisle": [
+  "n.",
+  "过道；走廊；通道",
+  "He sat by the aisle seat."
+ ],
+ "alert": [
+  "adj./n.",
+  "警觉的；警戒；警报",
+  "Stay alert while crossing the street."
+ ],
+ "alike": [
+  "adj./adv.",
+  "相像的；同样地",
+  "The two brothers look very much alike."
+ ],
+ "alive": [
+  "adj.",
+  "活着的；有活力的；存在的",
+  "The old fish is still alive."
+ ],
+ "alley": [
+  "n.",
+  "小巷；胡同；小径",
+  "They met in a narrow alley."
+ ],
+ "allowance": [
+  "n.",
+  "津贴；补贴；限额",
+  "His parents give him a monthly allowance."
+ ],
+ "ally": [
+  "n./v.",
+  "盟友；同盟国；结盟",
+  "Britain was a close ally of America."
+ ],
+ "altitude": [
+  "n.",
+  "海拔；高度；高处",
+  "The plane flies at a high altitude."
+ ],
+ "altogether": [
+  "adv.",
+  "完全；总共；总而言之",
+  "The trip cost 500 yuan altogether."
+ ],
+ "amaze": [
+  "v.",
+  "使惊奇；使惊愕",
+  "Her talent never fails to amaze us."
+ ],
+ "ambassador": [
+  "n.",
+  "大使；使节",
+  "The ambassador gave a short speech."
+ ],
+ "ambulance": [
+  "n.",
+  "救护车",
+  "An ambulance rushed to the scene."
+ ],
+ "amuse": [
+  "v.",
+  "逗乐；使发笑；自娱",
+  "The clown amused the children greatly."
+ ],
+ "anchor": [
+  "n./v.",
+  "锚；主持人；固定；抛锚",
+  "The ship dropped anchor near the shore."
+ ],
+ "ankle": [
+  "n.",
+  "踝；脚踝",
+  "She hurt her ankle while running."
+ ],
+ "anniversary": [
+  "n.",
+  "周年纪念日",
+  "They celebrated their tenth wedding anniversary."
+ ],
+ "antique": [
+  "adj./n.",
+  "古老的；古董；古玩",
+  "This antique chair is very valuable."
+ ],
+ "anxious": [
+  "adj.",
+  "焦虑的；担忧的；渴望的",
+  "She felt anxious before the exam."
+ ],
+ "apart": [
+  "adv./adj.",
+  "分开地；相隔；除外",
+  "The two houses stand far apart."
+ ],
+ "apologise": [
+  "v.",
+  "道歉；认错",
+  "You should apologise to your friend."
+ ],
+ "appetite": [
+  "n.",
+  "食欲；胃口；欲望",
+  "Exercise gives you a good appetite."
+ ],
+ "applicable": [
+  "adj.",
+  "适用的；可应用的",
+  "This rule is applicable to all students."
+ ],
+ "approximate": [
+  "adj./v.",
+  "大约的；近似的；近似",
+  "The approximate cost is fifty dollars."
+ ],
+ "aptitude": [
+  "n.",
+  "天资；才能；倾向",
+  "She shows a real aptitude for music."
+ ],
+ "architecture": [
+  "n.",
+  "建筑学；建筑风格；结构",
+  "He studied architecture for five years."
+ ],
+ "argument": [
+  "n.",
+  "争论；论点；理由",
+  "They had a heated argument about money."
+ ],
+ "arrow": [
+  "n.",
+  "箭；箭头；指示符号",
+  "The arrow points to the exit."
+ ],
+ "art": [
+  "n.",
+  "艺术；美术；技艺",
+  "She loves modern art and music."
+ ],
+ "ascend": [
+  "v.",
+  "上升；攀登；升高",
+  "The balloon slowly ascended into the sky."
+ ],
+ "astronaut": [
+  "n.",
+  "宇航员；航天员",
+  "The astronaut walked on the moon."
+ ],
+ "atom": [
+  "n.",
+  "原子；微粒",
+  "Water has two hydrogen atoms."
+ ],
+ "audio": [
+  "adj./n.",
+  "音频的；声音的；音响",
+  "The audio quality of this film is poor."
+ ],
+ "authentic": [
+  "adj.",
+  "真正的；真品的；可信的",
+  "This is an authentic Chinese painting."
+ ],
+ "automate": [
+  "v.",
+  "使自动化；自动操作",
+  "The factory automated most of its work."
+ ],
+ "avenue": [
+  "n.",
+  "大街；林荫道；途径",
+  "They walked along a wide avenue."
+ ],
+ "aviation": [
+  "n.",
+  "航空；航空学；飞行",
+  "He works in the aviation industry."
+ ],
+ "awe": [
+  "n.",
+  "敬畏；惊叹；惊奇",
+  "The children looked at the sky in awe."
+ ],
+ "awkward": [
+  "adj.",
+  "尴尬的；笨拙的；难处理的",
+  "There was an awkward silence."
+ ],
+ "bachelor": [
+  "n.",
+  "单身汉；学士",
+  "He got a bachelor of arts degree."
+ ],
+ "background": [
+  "n.",
+  "背景；经历；后台",
+  "She has a background in law."
+ ],
+ "backup": [
+  "n.",
+  "备份；后备；支持",
+  "Please make a backup of your files."
+ ],
+ "bacteria": [
+  "n.",
+  "细菌；细菌的复数",
+  "Some bacteria are harmful to health."
+ ],
+ "badge": [
+  "n.",
+  "徽章；标记；临时工作证",
+  "Everyone must wear a name badge."
+ ],
+ "baggage": [
+  "n.",
+  "行李；包袱",
+  "Your baggage is too heavy."
+ ],
+ "bait": [
+  "n./v.",
+  "饵；诱饵；引诱",
+  "He put fresh bait on the hook."
+ ],
+ "band": [
+  "n.",
+  "乐队；带子；频带",
+  "The band played all night."
+ ],
+ "bankrupt": [
+  "adj./v.",
+  "破产的；破产；使破产",
+  "The company went bankrupt last year."
+ ],
+ "banner": [
+  "n.",
+  "横幅；旗帜；标语",
+  "A large banner hung over the street."
+ ],
+ "banquet": [
+  "n.",
+  "宴会；盛宴",
+  "They held a banquet for the guests."
+ ],
+ "bar": [
+  "n./v.",
+  "酒吧；条；栏杆；阻挡",
+  "Let's meet at the bar tonight."
+ ],
+ "barber": [
+  "n.",
+  "理发师",
+  "The barber cut my hair short."
+ ],
+ "bare": [
+  "adj./v.",
+  "赤裸的；空的；仅有的；露出",
+  "He walked on the sand bare feet?"
+ ],
+ "barrel": [
+  "n.",
+  "桶；一桶；枪管",
+  "They filled the barrel with water."
+ ],
+ "base": [
+  "n./v.",
+  "基础；基地；以…为基础",
+  "The idea has a solid base."
+ ],
+ "basin": [
+  "n.",
+  "盆；盆地；水池",
+  "Wash your hands in the basin."
+ ],
+ "basis": [
+  "n.",
+  "基础；根据；方式",
+  "We meet on a weekly basis."
+ ],
+ "batch": [
+  "n.",
+  "一批；一炉；批量",
+  "The first batch of bread is ready."
+ ],
+ "bay": [
+  "n.",
+  "海湾；港湾",
+  "A small boat sailed into the bay."
+ ],
+ "beach": [
+  "n.",
+  "海滩；海滨",
+  "We walked along the beach at sunset."
+ ],
+ "beam": [
+  "n./v.",
+  "梁；光束；照射；微笑",
+  "A beam of light came through the window."
+ ],
+ "beard": [
+  "n.",
+  "胡须；络腮胡",
+  "He grew a long beard last winter."
+ ],
+ "beast": [
+  "n.",
+  "野兽；畜生；令人厌恶的人",
+  "The lion is a wild beast."
+ ],
+ "beef": [
+  "n.",
+  "牛肉；抱怨",
+  "She cooked beef for dinner."
+ ],
+ "beer": [
+  "n.",
+  "啤酒",
+  "He drank a cold beer."
+ ],
+ "beforehand": [
+  "adv.",
+  "事先；预先；提前",
+  "Tell me beforehand if you are late."
+ ],
+ "beg": [
+  "v.",
+  "乞求；请求；恳求",
+  "I beg you to forgive me."
+ ],
+ "behalf": [
+  "n.",
+  "利益；方面；代表",
+  "I speak on behalf of the group."
+ ],
+ "believe": [
+  "v.",
+  "相信；认为；信任",
+  "I believe he is telling the truth."
+ ],
+ "beloved": [
+  "adj.",
+  "心爱的；挚爱的",
+  "She lost her beloved husband."
+ ],
+ "belt": [
+  "n.",
+  "腰带；皮带；地带",
+  "Please fasten your seat belt."
+ ],
+ "bench": [
+  "n.",
+  "长椅；长凳；法官席",
+  "They sat on a park bench."
+ ],
+ "beneath": [
+  "prep./adv.",
+  "在…下方；不如；在下面",
+  "A river runs beneath the bridge."
+ ],
+ "best-seller": [
+  "n.",
+  "畅销书；畅销品",
+  "Her first novel became a best-seller."
+ ],
+ "bet": [
+  "v./n.",
+  "打赌；赌注；肯定",
+  "I bet it will rain tomorrow."
+ ],
+ "bid": [
+  "v./n.",
+  "出价；投标；努力争取",
+  "He bid fifty dollars for the old clock."
+ ],
+ "bill": [
+  "n./v.",
+  "账单；议案；钞票；开账单",
+  "Can we have the bill, please?"
+ ],
+ "billion": [
+  "num./n.",
+  "十亿；大量",
+  "The city has over a billion people."
+ ],
+ "bind": [
+  "v.",
+  "捆绑；束缚；装订",
+  "Please bind the papers together."
+ ],
+ "biography": [
+  "n.",
+  "传记；生平",
+  "She is reading a biography of Lincoln."
+ ],
+ "biology": [
+  "n.",
+  "生物学；生物",
+  "He teaches biology at a college."
+ ],
+ "bit": [
+  "n.",
+  "一点；小块；片刻",
+  "I am a bit tired now."
+ ],
+ "bite": [
+  "v./n.",
+  "咬；叮；咬伤；一口",
+  "Don't let the dog bite you."
+ ],
+ "bitter": [
+  "adj.",
+  "苦的；痛苦的；严寒的",
+  "The coffee tastes too bitter."
+ ],
+ "blanket": [
+  "n.",
+  "毯子；覆盖层",
+  "She covered the child with a blanket."
+ ],
+ "blast": [
+  "n./v.",
+  "爆炸；一阵；猛烈批评；爆破",
+  "The blast broke all the windows."
+ ],
+ "bleed": [
+  "v.",
+  "流血；出血；榨取",
+  "His nose started to bleed again."
+ ],
+ "blend": [
+  "v./n.",
+  "混合；融汇；混合物",
+  "Blend the eggs and milk well."
+ ],
+ "bless": [
+  "v.",
+  "祝福；保佑；赐福",
+  "May God bless you always."
+ ],
+ "blind": [
+  "adj./v.",
+  "瞎的；盲目的；使失明",
+  "He is blind in one eye."
+ ],
+ "block": [
+  "n./v.",
+  "街区；大块；阻塞；阻挡",
+  "The snow blocked the road."
+ ],
+ "blood": [
+  "n.",
+  "血；血统；气质",
+  "The doctor took a sample of blood."
+ ],
+ "bloom": [
+  "v./n.",
+  "开花；繁荣；花朵",
+  "The roses bloom in early summer."
+ ],
+ "blow": [
+  "v./n.",
+  "吹；刮；打击；吹奏",
+  "The wind will blow hard tonight."
+ ],
+ "blur": [
+  "v./n.",
+  "使模糊；变模糊；模糊的东西",
+  "Tears blurred her eyes."
+ ],
+ "boast": [
+  "v./n.",
+  "夸耀；吹牛；以拥有…而自豪",
+  "He likes to boast about his car."
+ ],
+ "bomb": [
+  "n./v.",
+  "炸弹；轰炸；失败",
+  "A bomb exploded in the street."
+ ],
+ "bond": [
+  "n./v.",
+  "纽带；债券；结合；联结",
+  "The mother has a strong bond with her son."
+ ],
+ "bonus": [
+  "n.",
+  "奖金；额外的好处",
+  "All staff got a holiday bonus."
+ ],
+ "boom": [
+  "n./v.",
+  "繁荣；激增；轰鸣；迅速发展",
+  "The city saw a property boom."
+ ],
+ "bother": [
+  "v./n.",
+  "打扰；烦扰；麻烦",
+  "Sorry to bother you so late."
+ ],
+ "boundary": [
+  "n.",
+  "边界；界限；分界线",
+  "The river forms the boundary between them."
+ ],
+ "brag": [
+  "v.",
+  "吹嘘；夸耀",
+  "He bragged about winning the race."
+ ],
+ "branch": [
+  "n./v.",
+  "树枝；分支；分店；分岔",
+  "The bank opened a new branch."
+ ],
+ "brand": [
+  "n./v.",
+  "品牌；商标；打烙印",
+  "She always buys the same brand."
+ ],
+ "breakdown": [
+  "n.",
+  "故障；崩溃；分类；破裂",
+  "A car breakdown delayed us."
+ ],
+ "breakthrough": [
+  "n.",
+  "突破；重大进展",
+  "Scientists made a major breakthrough."
+ ],
+ "breath": [
+  "n.",
+  "呼吸；气息；一口气",
+  "Take a deep breath and relax."
+ ],
+ "breeze": [
+  "n.",
+  "微风；轻而易举的事",
+  "A cool breeze blew from the sea."
+ ],
+ "brochure": [
+  "n.",
+  "小册子；宣传册",
+  "The hotel sent us a brochure."
+ ],
+ "brunch": [
+  "n.",
+  "早午餐",
+  "We had brunch at a small cafe."
+ ],
+ "brutal": [
+  "adj.",
+  "残忍的；野蛮的；严酷的",
+  "The attack was brutal and sudden."
+ ],
+ "bubble": [
+  "n./v.",
+  "气泡；泡沫；冒泡",
+  "Soap bubbles floated in the air."
+ ],
+ "bucket": [
+  "n.",
+  "桶；水桶；一桶",
+  "He filled the bucket with water."
+ ],
+ "buckle": [
+  "n./v.",
+  "带扣；扣紧；弯曲",
+  "Please buckle your seat belt."
+ ],
+ "bug": [
+  "n./v.",
+  "虫子；小毛病；程序错误；安装窃听器",
+  "There is a bug in the software."
+ ],
+ "bulb": [
+  "n.",
+  "灯泡；球茎",
+  "The light bulb has burned out."
+ ],
+ "bump": [
+  "v./n.",
+  "碰撞；颠簸；肿块",
+  "I bumped into an old friend."
+ ],
+ "bumper": [
+  "n./adj.",
+  "保险杠；缓冲器；丰收的",
+  "The car's bumper was slightly damaged."
+ ],
+ "bundle": [
+  "n./v.",
+  "捆；包；束；捆扎",
+  "He carried a bundle of newspapers."
+ ],
+ "butter": [
+  "n./v.",
+  "黄油；涂黄油",
+  "Spread some butter on the bread."
+ ],
+ "bypass": [
+  "n./v.",
+  "旁道；绕行；避开；绕过",
+  "We took the bypass to avoid traffic."
+ ],
+ "bystander": [
+  "n.",
+  "旁观者；看客",
+  "A bystander called the ambulance."
+ ],
+ "cabin": [
+  "n.",
+  "小屋；船舱；机舱",
+  "They stayed in a small wooden cabin."
+ ],
+ "cabinet": [
+  "n.",
+  "橱柜；内阁；储藏柜",
+  "The cups are in the kitchen cabinet."
+ ],
+ "cable": [
+  "n./v.",
+  "电缆；缆绳；电报；发电报",
+  "They laid a new cable under the sea."
+ ],
+ "calculate": [
+  "v.",
+  "计算；估计；打算",
+  "Let me calculate the total cost."
+ ],
+ "calendar": [
+  "n.",
+  "日历；历法；日程表",
+  "Mark the date on your calendar."
+ ],
+ "calorie": [
+  "n.",
+  "卡路里；热量",
+  "This drink has very few calories."
+ ],
+ "camp": [
+  "n./v.",
+  "营地；宿营；露营",
+  "They set up camp near the river."
+ ],
+ "campus": [
+  "n.",
+  "校园；校区",
+  "Our campus is large and green."
+ ],
+ "canal": [
+  "n.",
+  "运河；水道；管道",
+  "Boats pass through the canal every day."
+ ],
+ "cancer": [
+  "n.",
+  "癌症；毒瘤；弊端",
+  "Smoking can cause cancer."
+ ],
+ "candle": [
+  "n.",
+  "蜡烛；烛光",
+  "She lit a candle in the dark."
+ ]
+}

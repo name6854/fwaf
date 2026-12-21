@@ -1,0 +1,832 @@
+{
+ "limb": [
+  "n.",
+  "肢体；树枝",
+  "He broke his leg and injured a limb."
+ ],
+ "liquor": [
+  "n.",
+  "烈酒；烈性酒",
+  "He never drinks liquor before driving."
+ ],
+ "literal": [
+  "adj.",
+  "字面的；原义的",
+  "The literal meaning of the word is different."
+ ],
+ "literature": [
+  "n.",
+  "文学；文献",
+  "She reads a lot of English literature."
+ ],
+ "living": [
+  "adj./n.",
+  "活着的；生计",
+  "My grandmother is still living at ninety."
+ ],
+ "loan": [
+  "n.",
+  "贷款；借款",
+  "The bank gave him a small loan."
+ ],
+ "lobby": [
+  "n./v.",
+  "大厅；游说",
+  "We waited for him in the hotel lobby."
+ ],
+ "lodge": [
+  "n./v.",
+  "小屋；住宿",
+  "They spent the night in a mountain lodge."
+ ],
+ "log": [
+  "n./v.",
+  "原木；日志",
+  "The captain kept a log of the trip."
+ ],
+ "logic": [
+  "n.",
+  "逻辑；道理",
+  "There is no logic in his argument."
+ ],
+ "loophole": [
+  "n.",
+  "漏洞；空子",
+  "They found a loophole in the law."
+ ],
+ "loyal": [
+  "adj.",
+  "忠诚的；忠实的",
+  "She has always been loyal to her friends."
+ ],
+ "lump": [
+  "n.",
+  "块；肿块",
+  "He put two lumps of sugar in his tea."
+ ],
+ "luxury": [
+  "n./adj.",
+  "奢侈；奢侈品",
+  "A new car is a luxury for him."
+ ],
+ "machinery": [
+  "n.",
+  "机器；机械",
+  "The factory uses modern machinery."
+ ],
+ "magnet": [
+  "n.",
+  "磁铁；有吸引力的人或物",
+  "The city is a magnet for young people."
+ ],
+ "magnificent": [
+  "adj.",
+  "壮丽的；极好的",
+  "We enjoyed a magnificent view from the hill."
+ ],
+ "mainstream": [
+  "n./adj.",
+  "主流；主流的",
+  "This idea is now part of mainstream thinking."
+ ],
+ "manipulate": [
+  "v.",
+  "操纵；操作",
+  "He tried to manipulate the results of the test."
+ ],
+ "manual": [
+  "adj./n.",
+  "手工的；手册",
+  "Read the manual before you use the machine."
+ ],
+ "march": [
+  "v./n.",
+  "行进；三月",
+  "The soldiers marched through the town."
+ ],
+ "margin": [
+  "n.",
+  "页边；差额；余量",
+  "He wrote a note in the margin of the book."
+ ],
+ "marine": [
+  "adj.",
+  "海洋的；海生的",
+  "The park protects many rare marine animals."
+ ],
+ "marvel": [
+  "v./n.",
+  "惊奇；奇迹",
+  "We stood there and marvelled at the stars."
+ ],
+ "marvellous": [
+  "adj.",
+  "绝妙的；极好的",
+  "We had a marvellous time at the party."
+ ],
+ "mask": [
+  "n./v.",
+  "面具；口罩；掩藏",
+  "Everyone had to wear a mask in the hospital."
+ ],
+ "massage": [
+  "n./v.",
+  "按摩",
+  "She gave him a back massage after work."
+ ],
+ "massive": [
+  "adj.",
+  "巨大的；大量的",
+  "The old building had massive stone walls."
+ ],
+ "mathematics": [
+  "n.",
+  "数学",
+  "He teaches mathematics at a middle school."
+ ],
+ "mature": [
+  "adj./v.",
+  "成熟的；成熟的",
+  "She is very mature for her age."
+ ],
+ "maximum": [
+  "adj./n.",
+  "最大的；最大值",
+  "The maximum speed here is sixty."
+ ],
+ "meantime": [
+  "n./adv.",
+  "其间；同时",
+  "In the meantime, you can stay here."
+ ],
+ "meanwhile": [
+  "adv.",
+  "同时；与此同时",
+  "She cooked dinner; meanwhile he cleaned the flat."
+ ],
+ "mechanic": [
+  "n.",
+  "机械师；修理工",
+  "The mechanic fixed my car in an hour."
+ ],
+ "mechanism": [
+  "n.",
+  "机制；机械装置",
+  "The clock has a simple mechanism."
+ ],
+ "media": [
+  "n.",
+  "媒体；大众传媒",
+  "The story was widely reported in the media."
+ ],
+ "medium": [
+  "adj./n.",
+  "中等的；媒介",
+  "He is of medium height and build."
+ ],
+ "melt": [
+  "v.",
+  "融化；溶解",
+  "The snow began to melt in the sun."
+ ],
+ "memo": [
+  "n.",
+  "备忘录；便条",
+  "She sent a short memo to the whole team."
+ ],
+ "memorial": [
+  "n./adj.",
+  "纪念碑；纪念的",
+  "They built a memorial for the fallen soldiers."
+ ],
+ "mental": [
+  "adj.",
+  "精神的；心理的",
+  "Exercise is good for both physical and mental health."
+ ],
+ "merchant": [
+  "n.",
+  "商人；批发商",
+  "The merchant sold silk to foreign buyers."
+ ],
+ "mess": [
+  "n./v.",
+  "混乱；脏乱",
+  "The room was in a terrible mess."
+ ],
+ "microwave": [
+  "n.",
+  "微波炉；微波",
+  "Heat the soup in the microwave for a minute."
+ ],
+ "middle-class": [
+  "adj./n.",
+  "中产阶级的；中产阶级",
+  "She grew up in a middle-class family."
+ ],
+ "migrate": [
+  "v.",
+  "迁移；迁徙",
+  "Many birds migrate south in winter."
+ ],
+ "military": [
+  "adj./n.",
+  "军事的；军队",
+  "The country spent more on military training."
+ ],
+ "mill": [
+  "n./v.",
+  "磨坊；工厂；碾磨",
+  "The old mill still makes flour today."
+ ],
+ "minimum": [
+  "adj./n.",
+  "最小的；最小值",
+  "The minimum wage was raised last year."
+ ],
+ "minister": [
+  "n.",
+  "部长；牧师",
+  "The foreign minister visited Japan last week."
+ ],
+ "minor": [
+  "adj./n.",
+  "较小的；次要的",
+  "It is only a minor problem."
+ ],
+ "minus": [
+  "prep./adj.",
+  "减去；零下的",
+  "Ten minus five is five."
+ ],
+ "miracle": [
+  "n.",
+  "奇迹；令人惊奇的事",
+  "It was a miracle that nobody was hurt."
+ ],
+ "misery": [
+  "n.",
+  "痛苦；苦难",
+  "The war brought misery to millions."
+ ],
+ "misfortune": [
+  "n.",
+  "不幸；灾祸",
+  "He had the misfortune to lose his job."
+ ],
+ "mislead": [
+  "v.",
+  "误导；使误解",
+  "The advertisement may mislead young customers."
+ ],
+ "missile": [
+  "n.",
+  "导弹；投射物",
+  "The missile hit the target exactly."
+ ],
+ "missing": [
+  "adj.",
+  "失踪的；缺少的",
+  "The police are still looking for the missing boy."
+ ],
+ "mission": [
+  "n.",
+  "使命；任务",
+  "Their mission is to protect the forest."
+ ],
+ "misunderstand": [
+  "v.",
+  "误解；误会",
+  "Please do not misunderstand what I said."
+ ],
+ "mode": [
+  "n.",
+  "方式；模式",
+  "Put your phone in silent mode."
+ ],
+ "moderate": [
+  "adj./v.",
+  "适度的；中等的；缓和",
+  "He does moderate exercise every morning."
+ ],
+ "modest": [
+  "adj.",
+  "谦虚的；适度的",
+  "She is modest about her own success."
+ ],
+ "modify": [
+  "v.",
+  "修改；更改",
+  "We had to modify our plan."
+ ],
+ "moist": [
+  "adj.",
+  "潮湿的；湿润的",
+  "Keep the cake in a moist place."
+ ],
+ "monitor": [
+  "v./n.",
+  "监视；显示器",
+  "Doctors monitor his heart every hour."
+ ],
+ "monument": [
+  "n.",
+  "纪念碑；名胜",
+  "The monument stands in the middle of the square."
+ ],
+ "moreover": [
+  "adv.",
+  "而且；此外",
+  "The flat is small; moreover, it is expensive."
+ ],
+ "motel": [
+  "n.",
+  "汽车旅馆",
+  "We stopped at a motel by the road."
+ ],
+ "motion": [
+  "n.",
+  "运动；动作；提议",
+  "The machine is now in motion."
+ ],
+ "motive": [
+  "n.",
+  "动机；目的",
+  "What was his motive for helping us?"
+ ],
+ "motor": [
+  "n./adj.",
+  "马达；发动机；机动的",
+  "The motor makes a strange noise."
+ ],
+ "motorway": [
+  "n.",
+  "高速公路",
+  "The traffic on the motorway was very heavy."
+ ],
+ "mount": [
+  "v./n.",
+  "登上；增加；山",
+  "Prices continue to mount this year."
+ ],
+ "multiply": [
+  "v.",
+  "乘；繁殖；增加",
+  "Three multiplied by four is twelve."
+ ],
+ "mutual": [
+  "adj.",
+  "相互的；共同的",
+  "They work together for mutual benefit."
+ ],
+ "myth": [
+  "n.",
+  "神话；错误的看法",
+  "It is a myth that we use only ten percent."
+ ],
+ "namely": [
+  "adv.",
+  "即；也就是",
+  "Two students passed, namely Tom and Lily."
+ ],
+ "nap": [
+  "n./v.",
+  "小睡；打盹",
+  "He takes a nap after lunch every day."
+ ],
+ "napkin": [
+  "n.",
+  "餐巾；纸巾",
+  "She wiped her mouth with a napkin."
+ ],
+ "narrate": [
+  "v.",
+  "叙述；讲述",
+  "The old man narrated the story of his life."
+ ],
+ "nasty": [
+  "adj.",
+  "讨厌的；恶劣的",
+  "It was a nasty accident."
+ ],
+ "nationwide": [
+  "adj./adv.",
+  "全国性的；在全国",
+  "The company has a nationwide network."
+ ],
+ "necessity": [
+  "n.",
+  "必要性；必需品",
+  "Water is a necessity of life."
+ ],
+ "negative": [
+  "adj.",
+  "否定的；消极的；负的",
+  "Don't be so negative about the future."
+ ],
+ "neglect": [
+  "v./n.",
+  "忽视；疏忽",
+  "He neglected his health for years."
+ ],
+ "negotiate": [
+  "v.",
+  "谈判；协商",
+  "The two sides agreed to negotiate."
+ ],
+ "neighbourhood": [
+  "n.",
+  "邻近地区；街区",
+  "We moved to a quiet neighbourhood last year."
+ ],
+ "nerve": [
+  "n.",
+  "神经；勇气",
+  "The doctor checked the nerves in his arm."
+ ],
+ "nevertheless": [
+  "adv.",
+  "然而；尽管如此",
+  "It was raining; nevertheless, we went out."
+ ],
+ "noble": [
+  "adj.",
+  "高尚的；贵族的",
+  "It was a noble act to save the child."
+ ],
+ "nonsense": [
+  "n.",
+  "胡说；荒谬的事",
+  "Don't talk nonsense!"
+ ],
+ "norm": [
+  "n.",
+  "规范；准则",
+  "Working from home has become the norm."
+ ],
+ "notify": [
+  "v.",
+  "通知；告知",
+  "Please notify us of any change of address."
+ ],
+ "notion": [
+  "n.",
+  "观念；想法",
+  "I have no notion of what he means."
+ ],
+ "nourish": [
+  "v.",
+  "滋养；养育",
+  "Good food will nourish the body."
+ ],
+ "nuclear": [
+  "adj.",
+  "核的；原子能的",
+  "Many people are against nuclear weapons."
+ ],
+ "nuisance": [
+  "n.",
+  "讨厌的人或事；麻烦",
+  "The noise from the street is a nuisance."
+ ],
+ "numerous": [
+  "adj.",
+  "许多的；无数的",
+  "She has written numerous short stories."
+ ],
+ "nursery": [
+  "n.",
+  "托儿所；苗圃",
+  "The child goes to nursery every morning."
+ ],
+ "nutrition": [
+  "n.",
+  "营养；营养学",
+  "Good nutrition is important for children."
+ ],
+ "obesity": [
+  "n.",
+  "肥胖；肥胖症",
+  "Childhood obesity is a growing problem."
+ ],
+ "oblige": [
+  "v.",
+  "迫使；使感激",
+  "The rain obliged us to stay indoors."
+ ],
+ "obstacle": [
+  "n.",
+  "障碍；障碍物",
+  "Lack of money is the main obstacle."
+ ],
+ "occupation": [
+  "n.",
+  "职业；占领",
+  "Please write your name and occupation here."
+ ],
+ "occupy": [
+  "v.",
+  "占用；使忙碌",
+  "Books occupy most of the shelf."
+ ],
+ "odds": [
+  "n.",
+  "可能性；差异",
+  "The odds are against us this time."
+ ],
+ "offend": [
+  "v.",
+  "冒犯；使不快",
+  "I'm sorry if I offended you."
+ ],
+ "omit": [
+  "v.",
+  "省略；遗漏",
+  "Do not omit any question on the form."
+ ],
+ "ongoing": [
+  "adj.",
+  "持续的；进行中的",
+  "The investigation is still ongoing."
+ ],
+ "onion": [
+  "n.",
+  "洋葱",
+  "Add some onion to the soup."
+ ],
+ "opposite": [
+  "adj./prep.",
+  "相反的；对面的",
+  "The shop is opposite the post office."
+ ],
+ "opt": [
+  "v.",
+  "选择；挑选",
+  "Many students opt for online courses."
+ ],
+ "optimistic": [
+  "adj.",
+  "乐观的",
+  "She is optimistic about the future."
+ ],
+ "oral": [
+  "adj.",
+  "口头的；口头的",
+  "We have an oral exam tomorrow."
+ ],
+ "orbit": [
+  "n./v.",
+  "轨道；环绕运行",
+  "The moon is in orbit around the earth."
+ ],
+ "orchestra": [
+  "n.",
+  "管弦乐队",
+  "The orchestra played for two hours."
+ ],
+ "organ": [
+  "n.",
+  "器官；风琴",
+  "The heart is an important organ."
+ ],
+ "organise": [
+  "v.",
+  "组织；安排",
+  "They organised a concert for charity."
+ ],
+ "organism": [
+  "n.",
+  "生物；有机体",
+  "A tiny organism can cause a serious disease."
+ ],
+ "originate": [
+  "v.",
+  "起源；发源",
+  "The custom originated in ancient China."
+ ],
+ "ornament": [
+  "n.",
+  "装饰品；装饰",
+  "A glass bauble is a popular Christmas ornament."
+ ],
+ "outcome": [
+  "n.",
+  "结果；成果",
+  "We are waiting for the outcome of the talks."
+ ],
+ "outdated": [
+  "adj.",
+  "过时的；陈旧的",
+  "These clothes are completely outdated."
+ ],
+ "outdoors": [
+  "adv./n.",
+  "户外；在户外",
+  "The children like to play outdoors."
+ ],
+ "outlet": [
+  "n.",
+  "出口；销售店",
+  "The shop is an outlet for local crafts."
+ ],
+ "outlook": [
+  "n.",
+  "观点；前景；景色",
+  "The economic outlook is not good."
+ ],
+ "output": [
+  "n.",
+  "产量；输出",
+  "The factory has increased its output."
+ ],
+ "outset": [
+  "n.",
+  "开始；开端",
+  "He warned us at the outset."
+ ],
+ "oval": [
+  "adj./n.",
+  "椭圆形的；椭圆",
+  "She has an oval face."
+ ],
+ "overall": [
+  "adj./adv.",
+  "总的；总体上",
+  "Overall, the trip was a success."
+ ],
+ "overdue": [
+  "adj.",
+  "过期的；迟到的",
+  "The library book is two days overdue."
+ ],
+ "overhead": [
+  "adv./adj.",
+  "在头顶上；头顶的",
+  "A plane flew overhead."
+ ],
+ "overhear": [
+  "v.",
+  "无意中听到；偷听",
+  "I overheard them talking about the plan."
+ ],
+ "overlook": [
+  "v.",
+  "忽略；俯视",
+  "Don't overlook the small details."
+ ],
+ "overnight": [
+  "adv./adj.",
+  "一夜之间；整个夜晚",
+  "The weather changed overnight."
+ ],
+ "overseas": [
+  "adj./adv.",
+  "海外的；在海外",
+  "He studied overseas for three years."
+ ],
+ "oversee": [
+  "v.",
+  "监督；监管",
+  "She oversees the work of ten staff."
+ ],
+ "oversight": [
+  "n.",
+  "疏忽；监管",
+  "The mistake was due to a simple oversight."
+ ],
+ "overtake": [
+  "v.",
+  "超过；追上",
+  "It is dangerous to overtake on a bend."
+ ],
+ "overtime": [
+  "n./adv.",
+  "加班；超时",
+  "He did two hours of overtime."
+ ],
+ "overwhelm": [
+  "v.",
+  "压倒；使不知所措",
+  "She was overwhelmed by the good news."
+ ],
+ "pace": [
+  "n./v.",
+  "速度；步调；踱步",
+  "He walked at a fast pace."
+ ],
+ "packet": [
+  "n.",
+  "小包；数据包",
+  "He bought a packet of biscuits."
+ ],
+ "pad": [
+  "n./v.",
+  "垫子；便签本",
+  "She wrote the number on a pad."
+ ],
+ "painful": [
+  "adj.",
+  "疼痛的；痛苦的",
+  "He has a painful cut on his finger."
+ ],
+ "palace": [
+  "n.",
+  "宫殿；皇宫",
+  "The palace is open to the public."
+ ],
+ "palm": [
+  "n.",
+  "手掌；棕榈",
+  "She held the coin in her palm."
+ ],
+ "panic": [
+  "n./v.",
+  "恐慌；惊慌",
+  "There was panic when the fire started."
+ ],
+ "parade": [
+  "n./v.",
+  "游行；阅兵",
+  "A big parade was held on the square."
+ ],
+ "paradox": [
+  "n.",
+  "悖论；自相矛盾",
+  "It is a paradox that the rich often complain."
+ ],
+ "parallel": [
+  "adj./n.",
+  "平行的；相似的人或物",
+  "The road runs parallel to the river."
+ ],
+ "parcel": [
+  "n.",
+  "包裹；小包",
+  "A parcel arrived for you this morning."
+ ],
+ "parliament": [
+  "n.",
+  "议会；国会",
+  "The law was passed by parliament."
+ ],
+ "partial": [
+  "adj.",
+  "部分的；偏袒的",
+  "We only got a partial answer."
+ ],
+ "particle": [
+  "n.",
+  "微粒；粒子",
+  "Dust particles floated in the sun."
+ ],
+ "passion": [
+  "n.",
+  "热情；酷爱",
+  "She has a passion for music."
+ ],
+ "passive": [
+  "adj.",
+  "被动的；消极的",
+  "He took a passive role in the meeting."
+ ],
+ "passport": [
+  "n.",
+  "护照",
+  "Don't forget to take your passport."
+ ],
+ "password": [
+  "n.",
+  "密码；口令",
+  "I forgot my password again."
+ ],
+ "paste": [
+  "n./v.",
+  "糊；粘贴",
+  "Copy the text and paste it here."
+ ],
+ "pastime": [
+  "n.",
+  "消遣；娱乐",
+  "Reading is her favourite pastime."
+ ],
+ "pat": [
+  "v./n.",
+  "轻拍；轻抚",
+  "She patted the dog on the head."
+ ],
+ "patch": [
+  "n./v.",
+  "补丁；小块；修补",
+  "He sewed a patch on his old coat."
+ ],
+ "patent": [
+  "n./adj.",
+  "专利；专利的",
+  "They applied for a patent for the new device."
+ ],
+ "patient": [
+  "adj./n.",
+  "耐心的；病人",
+  "The doctor is very patient with children."
+ ]
+}

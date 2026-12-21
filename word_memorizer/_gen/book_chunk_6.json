@@ -1,0 +1,832 @@
+{
+  "pave": [
+    "v.",
+    "铺路；为…铺平道路",
+    "Workers paved the road last week."
+  ],
+  "payroll": [
+    "n.",
+    "工资单；薪金总额",
+    "The company cut its payroll this year."
+  ],
+  "peculiar": [
+    "adj.",
+    "奇怪的；独特的",
+    "She has a peculiar way of smiling."
+  ],
+  "peer": [
+    "n./v.",
+    "同龄人；凝视",
+    "Teenagers are easily influenced by their peers."
+  ],
+  "penalty": [
+    "n.",
+    "惩罚；罚款",
+    "He paid a penalty for parking here."
+  ],
+  "penetrate": [
+    "v.",
+    "穿透；渗入；洞察",
+    "Sunlight can penetrate the thin curtain."
+  ],
+  "pension": [
+    "n.",
+    "养老金；退休金",
+    "He lives on a small pension."
+  ],
+  "perceive": [
+    "v.",
+    "察觉；认为；理解",
+    "I perceived a change in her tone."
+  ],
+  "percentage": [
+    "n.",
+    "百分比；比例",
+    "A high percentage of students passed."
+  ],
+  "permanent": [
+    "adj.",
+    "永久的；长期的",
+    "She wants a permanent job here."
+  ],
+  "persist": [
+    "v.",
+    "坚持；持续存在",
+    "The pain persisted for three days."
+  ],
+  "personnel": [
+    "n.",
+    "全体人员；人事部门",
+    "The personnel office is on the second floor."
+  ],
+  "perspective": [
+    "n.",
+    "观点；透视；远景",
+    "Try to see things from her perspective."
+  ],
+  "pessimistic": [
+    "adj.",
+    "悲观的",
+    "Don't be so pessimistic about the future."
+  ],
+  "petrol": [
+    "n.",
+    "汽油",
+    "The car ran out of petrol on the way."
+  ],
+  "phase": [
+    "n.",
+    "阶段；时期",
+    "The project is in its final phase."
+  ],
+  "phenomenon": [
+    "n.",
+    "现象；非凡的人",
+    "This is a common social phenomenon."
+  ],
+  "philosophy": [
+    "n.",
+    "哲学；人生观",
+    "Her philosophy of life is simple."
+  ],
+  "photography": [
+    "n.",
+    "摄影；摄影术",
+    "Photography is his favorite hobby."
+  ],
+  "phrasal": [
+    "adj.",
+    "短语的",
+    "Phrasal verbs often confuse learners."
+  ],
+  "physical": [
+    "adj.",
+    "身体的；物质的；物理的",
+    "Regular physical exercise keeps you healthy."
+  ],
+  "physician": [
+    "n.",
+    "内科医生",
+    "The physician examined him carefully."
+  ],
+  "picnic": [
+    "n.",
+    "野餐",
+    "We had a picnic by the lake."
+  ],
+  "pierce": [
+    "v.",
+    "刺穿；穿透",
+    "The needle pierced his finger."
+  ],
+  "pigeon": [
+    "n.",
+    "鸽子",
+    "A pigeon landed on the windowsill."
+  ],
+  "pill": [
+    "n.",
+    "药丸；药片",
+    "Take one pill after every meal."
+  ],
+  "pillar": [
+    "n.",
+    "柱子；支柱",
+    "He is a pillar of the community."
+  ],
+  "pillow": [
+    "n.",
+    "枕头",
+    "She rested her head on the pillow."
+  ],
+  "pinch": [
+    "v./n.",
+    "捏；掐；一撮",
+    "He pinched her arm playfully."
+  ],
+  "pioneer": [
+    "n./v.",
+    "先驱；开拓者；开创",
+    "She was a pioneer in computer science."
+  ],
+  "pirate": [
+    "n.",
+    "海盗；盗版者",
+    "The pirates sailed into the harbor."
+  ],
+  "plague": [
+    "n./v.",
+    "瘟疫；折磨",
+    "The plague killed thousands of people."
+  ],
+  "platform": [
+    "n.",
+    "站台；平台；纲领",
+    "The train left from platform two."
+  ],
+  "please": [
+    "v./interj.",
+    "使高兴；请",
+    "Please close the door behind you."
+  ],
+  "pledge": [
+    "n./v.",
+    "誓言；保证",
+    "He pledged to support the plan."
+  ],
+  "plot": [
+    "n./v.",
+    "情节；阴谋；密谋",
+    "The plot of the novel is thrilling."
+  ],
+  "plough": [
+    "n./v.",
+    "犁；耕种",
+    "Farmers plough the fields in spring."
+  ],
+  "plug": [
+    "n./v.",
+    "插头；塞子；堵塞",
+    "Plug the charger into the wall."
+  ],
+  "plunge": [
+    "v.",
+    "投入；暴跌；猛冲",
+    "Prices plunged after the bad news."
+  ],
+  "polish": [
+    "v./n.",
+    "擦亮；润色",
+    "He polished his shoes before leaving."
+  ],
+  "poll": [
+    "n./v.",
+    "民意调查；投票",
+    "The latest poll shows a clear lead."
+  ],
+  "pollution": [
+    "n.",
+    "污染",
+    "Air pollution is a serious problem."
+  ],
+  "pond": [
+    "n.",
+    "池塘",
+    "Ducks are swimming in the pond."
+  ],
+  "popularity": [
+    "n.",
+    "流行；受欢迎",
+    "The song increased his popularity."
+  ],
+  "pork": [
+    "n.",
+    "猪肉",
+    "We had roast pork for dinner."
+  ],
+  "portable": [
+    "adj.",
+    "便携的；手提的",
+    "She bought a portable radio."
+  ],
+  "portion": [
+    "n.",
+    "部分；一份",
+    "Save a portion of the cake for me."
+  ],
+  "pose": [
+    "v./n.",
+    "摆姿势；造成；姿态",
+    "The rain poses a risk to crops."
+  ],
+  "postage": [
+    "n.",
+    "邮资；邮费",
+    "How much is the postage to Japan?"
+  ],
+  "postcard": [
+    "n.",
+    "明信片",
+    "He sent me a postcard from Paris."
+  ],
+  "postpone": [
+    "v.",
+    "推迟；延期",
+    "They postponed the meeting until Monday."
+  ],
+  "posture": [
+    "n.",
+    "姿势；态度",
+    "Good posture protects your back."
+  ],
+  "poverty": [
+    "n.",
+    "贫穷；贫困",
+    "Many families live in poverty."
+  ],
+  "powder": [
+    "n.",
+    "粉末；火药",
+    "She added milk powder to the cup."
+  ],
+  "precaution": [
+    "n.",
+    "预防措施",
+    "Wear a helmet as a precaution."
+  ],
+  "preface": [
+    "n.",
+    "序言；前言",
+    "The author thanked readers in the preface."
+  ],
+  "pregnant": [
+    "adj.",
+    "怀孕的；意味深长的",
+    "She is five months pregnant."
+  ],
+  "prejudice": [
+    "n.",
+    "偏见；成见",
+    "We must fight against racial prejudice."
+  ],
+  "preliminary": [
+    "adj.",
+    "初步的；预备的",
+    "These are only preliminary results."
+  ],
+  "prescribe": [
+    "v.",
+    "开处方；规定",
+    "The doctor prescribed some medicine."
+  ],
+  "president": [
+    "n.",
+    "总统；校长；总裁",
+    "The president gave a short speech."
+  ],
+  "prevail": [
+    "v.",
+    "盛行；获胜；说服",
+    "Justice will prevail in the end."
+  ],
+  "prime": [
+    "adj./n.",
+    "主要的；首要的；全盛期",
+    "Health is our prime concern."
+  ],
+  "primitive": [
+    "adj.",
+    "原始的；简陋的",
+    "They live in primitive conditions."
+  ],
+  "principal": [
+    "adj./n.",
+    "主要的；校长",
+    "The principal addressed the students."
+  ],
+  "print": [
+    "v./n.",
+    "印刷；打印；印刷品",
+    "Please print two copies of this file."
+  ],
+  "prior": [
+    "adj.",
+    "先前的；优先的",
+    "She has no prior experience in sales."
+  ],
+  "privilege": [
+    "n.",
+    "特权；荣幸",
+    "It is a privilege to meet you."
+  ],
+  "probable": [
+    "adj.",
+    "很可能发生的",
+    "It is probable that he will come."
+  ],
+  "proceed": [
+    "v.",
+    "继续进行；前进",
+    "Let's proceed with the next item."
+  ],
+  "procession": [
+    "n.",
+    "队伍；行列",
+    "A procession moved slowly through town."
+  ],
+  "proclaim": [
+    "v.",
+    "宣布；宣告",
+    "They proclaimed him king that day."
+  ],
+  "proficient": [
+    "adj.",
+    "熟练的；精通的",
+    "She is proficient in English."
+  ],
+  "profound": [
+    "adj.",
+    "深刻的；深远的",
+    "His words had a profound effect."
+  ],
+  "programme": [
+    "n.",
+    "节目；计划；程序",
+    "We watched an interesting programme last night."
+  ],
+  "prohibit": [
+    "v.",
+    "禁止",
+    "Smoking is prohibited in this building."
+  ],
+  "prominent": [
+    "adj.",
+    "突出的；著名的",
+    "She is a prominent local lawyer."
+  ],
+  "prompt": [
+    "adj./v.",
+    "及时的；促使",
+    "Thank you for your prompt reply."
+  ],
+  "prospect": [
+    "n.",
+    "前景；可能性；景象",
+    "The prospect of travel excites me."
+  ],
+  "protein": [
+    "n.",
+    "蛋白质",
+    "Eggs are a good source of protein."
+  ],
+  "protest": [
+    "n./v.",
+    "抗议；反对",
+    "Students protested against the new rules."
+  ],
+  "provided": [
+    "conj.",
+    "假如；只要",
+    "You can go provided you finish your work."
+  ],
+  "provoke": [
+    "v.",
+    "激怒；引起",
+    "His remarks provoked an angry reply."
+  ],
+  "psychology": [
+    "n.",
+    "心理学；心理",
+    "She is studying psychology at college."
+  ],
+  "public": [
+    "adj./n.",
+    "公共的；公众",
+    "The park is open to the public."
+  ],
+  "publish": [
+    "v.",
+    "出版；发表",
+    "The magazine will publish her story."
+  ],
+  "pulse": [
+    "n.",
+    "脉搏；脉冲",
+    "The nurse checked his pulse."
+  ],
+  "pump": [
+    "n./v.",
+    "泵；抽水",
+    "He pumped water from the well."
+  ],
+  "punch": [
+    "v./n.",
+    "用拳猛击；打孔",
+    "He punched the bag hard."
+  ],
+  "punctual": [
+    "adj.",
+    "守时的",
+    "Please be punctual for the meeting."
+  ],
+  "puzzle": [
+    "n./v.",
+    "谜；难题；使困惑",
+    "Her answer puzzled the teacher."
+  ],
+  "quake": [
+    "v./n.",
+    "颤抖；地震",
+    "The ground quaked beneath us."
+  ],
+  "qualify": [
+    "v.",
+    "使合格；取得资格",
+    "He qualified as a doctor last year."
+  ],
+  "queue": [
+    "n./v.",
+    "队列；排队",
+    "People queued for tickets all morning."
+  ],
+  "quit": [
+    "v.",
+    "停止；离开；辞职",
+    "He quit his job last month."
+  ],
+  "radar": [
+    "n.",
+    "雷达",
+    "The plane was tracked by radar."
+  ],
+  "radiation": [
+    "n.",
+    "辐射",
+    "Radiation can damage human cells."
+  ],
+  "radical": [
+    "adj.",
+    "根本的；激进的",
+    "They demanded radical changes."
+  ],
+  "rag": [
+    "n.",
+    "破布；抹布",
+    "He cleaned the table with a rag."
+  ],
+  "rage": [
+    "n./v.",
+    "狂怒；肆虐",
+    "He was in a rage over the delay."
+  ],
+  "rank": [
+    "n./v.",
+    "等级；排名；位居",
+    "She ranks first in her class."
+  ],
+  "ratio": [
+    "n.",
+    "比率；比例",
+    "The ratio of men to women is two to one."
+  ],
+  "rational": [
+    "adj.",
+    "理性的；合理的",
+    "We need a rational decision."
+  ],
+  "raw": [
+    "adj.",
+    "生的；未加工的；原始的",
+    "He ate some raw vegetables."
+  ],
+  "realise": [
+    "v.",
+    "意识到；实现",
+    "I realised my mistake at once."
+  ],
+  "realm": [
+    "n.",
+    "领域；王国",
+    "Space is a fascinating realm for us."
+  ],
+  "reap": [
+    "v.",
+    "收割；获得",
+    "Farmers reap the crops in autumn."
+  ],
+  "rear": [
+    "n./v.",
+    "后部；抚养；饲养",
+    "He sat in the rear of the car."
+  ],
+  "rebel": [
+    "n./v.",
+    "反叛者；反抗",
+    "The rebels took over the city."
+  ],
+  "recall": [
+    "v.",
+    "回忆起；召回",
+    "I can't recall her name."
+  ],
+  "receipt": [
+    "n.",
+    "收据；接受",
+    "Keep the receipt for your purchase."
+  ],
+  "recently": [
+    "adv.",
+    "最近；近来",
+    "I have recently moved to Beijing."
+  ],
+  "receptionist": [
+    "n.",
+    "接待员",
+    "The receptionist answered the phone."
+  ],
+  "reckon": [
+    "v.",
+    "认为；估计",
+    "I reckon it will rain tonight."
+  ],
+  "recognise": [
+    "v.",
+    "认出；承认；认可",
+    "I didn't recognise you at first."
+  ],
+  "recreation": [
+    "n.",
+    "娱乐；消遣",
+    "Swimming is my favorite recreation."
+  ],
+  "recruit": [
+    "v./n.",
+    "招募；新成员",
+    "The army recruits young men every year."
+  ],
+  "refine": [
+    "v.",
+    "提炼；改进",
+    "Scientists refined the original process."
+  ],
+  "reform": [
+    "v./n.",
+    "改革；改造",
+    "The government plans to reform taxes."
+  ],
+  "region": [
+    "n.",
+    "地区；区域",
+    "This region is famous for tea."
+  ],
+  "register": [
+    "v./n.",
+    "登记；注册；登记簿",
+    "Please register at the front desk."
+  ],
+  "regulate": [
+    "v.",
+    "管理；调节",
+    "Laws regulate the use of water."
+  ],
+  "reinforce": [
+    "v.",
+    "加强；增援",
+    "The news reinforced my belief."
+  ],
+  "relay": [
+    "v./n.",
+    "转达；接力",
+    "She relayed the message to us."
+  ],
+  "relevant": [
+    "adj.",
+    "相关的；有关的",
+    "Please give me all relevant documents."
+  ],
+  "reliable": [
+    "adj.",
+    "可靠的；可信赖的",
+    "He is a reliable friend."
+  ],
+  "relieve": [
+    "v.",
+    "减轻；缓解；宽慰",
+    "The medicine relieved her pain."
+  ],
+  "religion": [
+    "n.",
+    "宗教；信仰",
+    "People here practice many religions."
+  ],
+  "reluctant": [
+    "adj.",
+    "不情愿的；勉强的",
+    "She was reluctant to leave home."
+  ],
+  "remedy": [
+    "n./v.",
+    "补救办法；治疗；纠正",
+    "There is no easy remedy for this."
+  ],
+  "remote": [
+    "adj.",
+    "遥远的；偏僻的",
+    "They live in a remote village."
+  ],
+  "render": [
+    "v.",
+    "使成为；提供；表达",
+    "The accident rendered him speechless."
+  ],
+  "renew": [
+    "v.",
+    "更新；续订",
+    "I must renew my passport soon."
+  ],
+  "renovation": [
+    "n.",
+    "翻新；修复",
+    "The renovation took six months."
+  ],
+  "rental": [
+    "n.",
+    "租金；租赁",
+    "The rental fee is paid monthly."
+  ],
+  "repress": [
+    "v.",
+    "抑制；镇压",
+    "She repressed her tears and smiled."
+  ],
+  "reproduce": [
+    "v.",
+    "复制；繁殖",
+    "Birds reproduce in the spring."
+  ],
+  "resemble": [
+    "v.",
+    "像；与…相似",
+    "She resembles her mother closely."
+  ],
+  "resent": [
+    "v.",
+    "怨恨；不满",
+    "He resented being treated unfairly."
+  ],
+  "reside": [
+    "v.",
+    "居住；存在于",
+    "He resides in the countryside now."
+  ],
+  "resolve": [
+    "v.",
+    "解决；决心",
+    "They resolved the problem quickly."
+  ],
+  "resort": [
+    "n./v.",
+    "度假胜地；诉诸",
+    "We stayed at a seaside resort."
+  ],
+  "respondent": [
+    "n.",
+    "回答者；受访者",
+    "Most respondents supported the plan."
+  ],
+  "restore": [
+    "v.",
+    "恢复；修复",
+    "The old house was restored last year."
+  ],
+  "restrain": [
+    "v.",
+    "抑制；约束",
+    "He could not restrain his anger."
+  ],
+  "resume": [
+    "v./n.",
+    "继续；恢复；简历",
+    "She resumed her studies after lunch."
+  ],
+  "retain": [
+    "v.",
+    "保留；保持",
+    "The company retains its best staff."
+  ],
+  "retreat": [
+    "v./n.",
+    "撤退；退却；隐居处",
+    "The army retreated to the river."
+  ],
+  "revenue": [
+    "n.",
+    "收入；税收",
+    "The company's revenue doubled."
+  ],
+  "reverse": [
+    "v./adj.",
+    "颠倒；倒退；相反的",
+    "Please reverse the car carefully."
+  ],
+  "revise": [
+    "v.",
+    "修改；复习",
+    "I need time to revise my essay."
+  ],
+  "revolve": [
+    "v.",
+    "旋转；围绕",
+    "The earth revolves around the sun."
+  ],
+  "reward": [
+    "n./v.",
+    "奖励；报酬；奖赏",
+    "He received a reward for his help."
+  ],
+  "rhythm": [
+    "n.",
+    "节奏；韵律",
+    "She danced to the rhythm of the music."
+  ],
+  "ribbon": [
+    "n.",
+    "丝带；缎带",
+    "She tied her hair with a ribbon."
+  ],
+  "rid": [
+    "v.",
+    "使摆脱；除去",
+    "We must get rid of this old sofa."
+  ],
+  "ridiculous": [
+    "adj.",
+    "荒谬的；可笑的",
+    "That is a ridiculous idea."
+  ],
+  "riot": [
+    "n./v.",
+    "暴乱；骚乱",
+    "A riot broke out in the city."
+  ],
+  "rip": [
+    "v.",
+    "撕裂；撕开",
+    "He ripped the letter into pieces."
+  ],
+  "ripe": [
+    "adj.",
+    "成熟的；时机成熟的",
+    "These bananas are ripe now."
+  ],
+  "rival": [
+    "n./v.",
+    "对手；竞争者；与…匹敌",
+    "The two rivals compete for the prize."
+  ],
+  "roar": [
+    "v./n.",
+    "吼叫；咆哮",
+    "The lion roared loudly in the cage."
+  ],
+  "roast": [
+    "v./adj.",
+    "烤；烘；烤制的",
+    "We roasted chicken for dinner."
+  ],
+  "rob": [
+    "v.",
+    "抢劫；剥夺",
+    "Two men robbed the bank yesterday."
+  ],
+  "romance": [
+    "n.",
+    "爱情；浪漫故事",
+    "Their romance began in college."
+  ],
+  "rouse": [
+    "v.",
+    "唤醒；激起",
+    "The noise roused him from sleep."
+  ]
+}

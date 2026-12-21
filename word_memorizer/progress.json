@@ -1,0 +1,26 @@
+{
+  "words": {
+    "2856": {
+      "correct": 0,
+      "wrong": 1,
+      "studied": true,
+      "passed": false
+    },
+    "3307": {
+      "correct": 1,
+      "wrong": 0,
+      "studied": true,
+      "passed": false
+    }
+  },
+  "total": 2,
+  "correct": 1,
+  "streak": 1,
+  "best_streak": 1,
+  "days": [
+    "2026-12-16"
+  ],
+  "review_passes": 0,
+  "review_attempts": 0,
+  "last_review": null
+}

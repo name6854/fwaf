@@ -1,0 +1,807 @@
+{
+  "table": [
+    "n.",
+    "桌子；表格；目录",
+    "We sat around the table."
+  ],
+  "tail": [
+    "n.",
+    "尾巴；尾部；末端",
+    "The dog wagged its tail."
+  ],
+  "take": [
+    "v.",
+    "拿；取；花费",
+    "Please take this book."
+  ],
+  "talent": [
+    "n.",
+    "天赋；才能；人才",
+    "She has a talent for singing."
+  ],
+  "talk": [
+    "v./n.",
+    "说话；谈话",
+    "We talked all night long."
+  ],
+  "tall": [
+    "adj.",
+    "高的；身材高的",
+    "That tall man is my uncle."
+  ],
+  "taste": [
+    "n./v.",
+    "味道；品尝；品味",
+    "This soup tastes very good."
+  ],
+  "tax": [
+    "n./v.",
+    "税；税收；征税",
+    "Everyone must pay income tax."
+  ],
+  "teach": [
+    "v.",
+    "教；讲授；教导",
+    "I teach English at this school."
+  ],
+  "team": [
+    "n.",
+    "队；团队；一组",
+    "Our team won the match."
+  ],
+  "tear": [
+    "n./v.",
+    "眼泪；撕破",
+    "She wiped a tear from her eye."
+  ],
+  "technology": [
+    "n.",
+    "技术；科技",
+    "New technology changes our daily lives."
+  ],
+  "telephone": [
+    "n./v.",
+    "电话；打电话",
+    "I called her by telephone."
+  ],
+  "television": [
+    "n.",
+    "电视；电视机",
+    "We watch television every evening."
+  ],
+  "tell": [
+    "v.",
+    "告诉；讲述；辨别",
+    "Tell me the truth, please."
+  ],
+  "temperature": [
+    "n.",
+    "温度；体温",
+    "The temperature is very low today."
+  ],
+  "temple": [
+    "n.",
+    "庙宇；寺院；太阳穴",
+    "We visited an old temple."
+  ],
+  "temporary": [
+    "adj.",
+    "暂时的；临时的",
+    "This is only a temporary job."
+  ],
+  "tennis": [
+    "n.",
+    "网球",
+    "He plays tennis every weekend."
+  ],
+  "term": [
+    "n.",
+    "学期；术语；期限",
+    "The new term begins next Monday."
+  ],
+  "terrible": [
+    "adj.",
+    "可怕的；糟糕的",
+    "The weather here is terrible."
+  ],
+  "test": [
+    "n./v.",
+    "测试；考试；检验",
+    "We had a math test today."
+  ],
+  "text": [
+    "n./v.",
+    "文本；正文；发短信",
+    "Please read the text carefully."
+  ],
+  "than": [
+    "conj./prep.",
+    "比；比较",
+    "He is taller than his brother."
+  ],
+  "thank": [
+    "v.",
+    "感谢；谢谢",
+    "Thank you for your help."
+  ],
+  "theatre": [
+    "n.",
+    "剧院；剧场；戏剧",
+    "We went to the theatre last night."
+  ],
+  "theory": [
+    "n.",
+    "理论；学说；原理",
+    "This theory is hard to prove."
+  ],
+  "thick": [
+    "adj.",
+    "厚的；粗的；浓的",
+    "The ice is thick enough."
+  ],
+  "thin": [
+    "adj.",
+    "薄的；瘦的；细的",
+    "She is very thin and tall."
+  ],
+  "thing": [
+    "n.",
+    "东西；事情；事物",
+    "I have many things to do."
+  ],
+  "think": [
+    "v.",
+    "想；认为；思考",
+    "I think it will rain."
+  ],
+  "third": [
+    "num./adj.",
+    "第三；三分之一的",
+    "He lives on the third floor."
+  ],
+  "though": [
+    "conj./adv.",
+    "虽然；尽管；可是",
+    "Though he is young, he is wise."
+  ],
+  "thought": [
+    "n.",
+    "想法；思想；思考",
+    "That is a good thought."
+  ],
+  "thousand": [
+    "num./n.",
+    "一千；许多",
+    "The town has two thousand people."
+  ],
+  "ticket": [
+    "n.",
+    "票；入场券；罚单",
+    "I bought two train tickets."
+  ],
+  "tidy": [
+    "adj./v.",
+    "整洁的；整理",
+    "Please keep your desk tidy."
+  ],
+  "tie": [
+    "n./v.",
+    "领带；系；捆绑",
+    "He wears a red tie."
+  ],
+  "tight": [
+    "adj./adv.",
+    "紧的；紧紧地",
+    "This pair of shoes is tight."
+  ],
+  "till": [
+    "prep./conj.",
+    "直到；直到……为止",
+    "Wait here till I come back."
+  ],
+  "time": [
+    "n.",
+    "时间；次数；时代",
+    "We have no time to waste."
+  ],
+  "tiny": [
+    "adj.",
+    "极小的；微小的",
+    "A tiny bird sat on the roof."
+  ],
+  "tired": [
+    "adj.",
+    "疲倦的；厌倦的",
+    "I feel tired after work."
+  ],
+  "title": [
+    "n.",
+    "标题；头衔；称号",
+    "What is the title of the film?"
+  ],
+  "together": [
+    "adv.",
+    "一起；共同；同时",
+    "Let us go there together."
+  ],
+  "tomorrow": [
+    "adv./n.",
+    "明天；将来",
+    "We will start tomorrow morning."
+  ],
+  "tonight": [
+    "adv./n.",
+    "今晚；今夜",
+    "Are you free tonight?"
+  ],
+  "tool": [
+    "n.",
+    "工具；器具；手段",
+    "This tool is used for cutting."
+  ],
+  "tooth": [
+    "n.",
+    "牙齿；齿",
+    "My tooth hurts badly."
+  ],
+  "top": [
+    "n./adj.",
+    "顶部；最高的；最优秀的",
+    "The bird sat on the top branch."
+  ],
+  "total": [
+    "n./adj.",
+    "总数；全部的；总的",
+    "The total cost is fifty dollars."
+  ],
+  "touch": [
+    "v./n.",
+    "触摸；接触；感动",
+    "Do not touch the hot stove."
+  ],
+  "tough": [
+    "adj.",
+    "坚韧的；困难的；艰难的",
+    "That was a tough question."
+  ],
+  "tour": [
+    "n./v.",
+    "旅行；参观；巡游",
+    "They are on a tour of Europe."
+  ],
+  "towards": [
+    "prep.",
+    "朝；向；对于",
+    "He walked towards the door."
+  ],
+  "tower": [
+    "n.",
+    "塔；高楼；塔楼",
+    "We climbed the old tower."
+  ],
+  "town": [
+    "n.",
+    "城镇；市镇",
+    "He grew up in a small town."
+  ],
+  "toy": [
+    "n.",
+    "玩具",
+    "The child plays with toys."
+  ],
+  "track": [
+    "n./v.",
+    "轨道；痕迹；追踪",
+    "We followed the tracks in the snow."
+  ],
+  "trade": [
+    "n./v.",
+    "贸易；交易；行业",
+    "Trade between the two countries grows."
+  ],
+  "traffic": [
+    "n.",
+    "交通；流量；运输",
+    "Traffic is heavy this morning."
+  ],
+  "train": [
+    "n./v.",
+    "火车；训练；培养",
+    "We took a train to the city."
+  ],
+  "translate": [
+    "v.",
+    "翻译；转化",
+    "Can you translate this sentence?"
+  ],
+  "treat": [
+    "v./n.",
+    "对待；治疗；请客",
+    "The doctor treated her leg."
+  ],
+  "tree": [
+    "n.",
+    "树；树木",
+    "Birds sing in the old tree."
+  ],
+  "trip": [
+    "n./v.",
+    "旅行；行程；绊倒",
+    "We took a trip to the mountains."
+  ],
+  "trouble": [
+    "n./v.",
+    "麻烦；困难；烦恼",
+    "He is in serious trouble."
+  ],
+  "true": [
+    "adj.",
+    "真实的；正确的；忠实的",
+    "Is the story true?"
+  ],
+  "trust": [
+    "v./n.",
+    "信任；相信；信赖",
+    "I trust him completely."
+  ],
+  "truth": [
+    "n.",
+    "真相；真理；事实",
+    "Please tell me the truth."
+  ],
+  "try": [
+    "v./n.",
+    "尝试；努力；试图",
+    "Try to finish it today."
+  ],
+  "turn": [
+    "v./n.",
+    "转动；转变；轮流",
+    "Turn left at the traffic light."
+  ],
+  "twice": [
+    "adv.",
+    "两次；两倍",
+    "I have seen this film twice."
+  ],
+  "type": [
+    "n./v.",
+    "类型；种类；打字",
+    "What type of music do you like?"
+  ],
+  "ugly": [
+    "adj.",
+    "丑的；难看的；丑恶的",
+    "That building looks very ugly."
+  ],
+  "unable": [
+    "adj.",
+    "不能的；无能力的",
+    "He was unable to come."
+  ],
+  "uncle": [
+    "n.",
+    "叔叔；伯父；舅舅",
+    "My uncle lives in Beijing."
+  ],
+  "under": [
+    "prep.",
+    "在……下面；少于；在……中",
+    "The cat is under the table."
+  ],
+  "understand": [
+    "v.",
+    "理解；明白；懂得",
+    "I understand your problem."
+  ],
+  "unfair": [
+    "adj.",
+    "不公平的；不公正的",
+    "The rule is unfair to us."
+  ],
+  "unfortunately": [
+    "adv.",
+    "不幸地；遗憾的是",
+    "Unfortunately, he was late."
+  ],
+  "uniform": [
+    "n./adj.",
+    "制服；一致的；统一的",
+    "The students wear a blue uniform."
+  ],
+  "union": [
+    "n.",
+    "联合；联盟；工会",
+    "The union protects its workers."
+  ],
+  "unit": [
+    "n.",
+    "单位；单元；部件",
+    "This book has ten units."
+  ],
+  "universe": [
+    "n.",
+    "宇宙；世界；领域",
+    "The universe is very large."
+  ],
+  "unless": [
+    "conj.",
+    "除非；如果不",
+    "I will go unless it rains."
+  ],
+  "until": [
+    "prep./conj.",
+    "直到……时；直到",
+    "We waited until it stopped raining."
+  ],
+  "unusual": [
+    "adj.",
+    "不寻常的；特别的",
+    "This is an unusual case."
+  ],
+  "upset": [
+    "adj./v.",
+    "心烦的；使不安；打翻",
+    "She was upset about the news."
+  ],
+  "upstairs": [
+    "adv./adj.",
+    "在楼上；楼上的",
+    "The baby is sleeping upstairs."
+  ],
+  "useful": [
+    "adj.",
+    "有用的；有益的",
+    "This dictionary is very useful."
+  ],
+  "usual": [
+    "adj.",
+    "通常的；平常的",
+    "He came earlier than usual."
+  ],
+  "usually": [
+    "adv.",
+    "通常；经常",
+    "I usually get up at six."
+  ],
+  "vacation": [
+    "n.",
+    "假期；休假",
+    "We spent the vacation at home."
+  ],
+  "valley": [
+    "n.",
+    "山谷；峡谷；流域",
+    "A river runs through the valley."
+  ],
+  "value": [
+    "n./v.",
+    "价值；数值；重视",
+    "This old book has great value."
+  ],
+  "various": [
+    "adj.",
+    "各种各样的；不同的",
+    "The shop sells various fruits."
+  ],
+  "vegetable": [
+    "n.",
+    "蔬菜；植物",
+    "Eat more fresh vegetables."
+  ],
+  "vehicle": [
+    "n.",
+    "车辆；交通工具；工具",
+    "No vehicle can enter this street."
+  ],
+  "very": [
+    "adv./adj.",
+    "很；非常；恰好的",
+    "This is a very good idea."
+  ],
+  "village": [
+    "n.",
+    "村庄；村子",
+    "The village is quiet and small."
+  ],
+  "visit": [
+    "v./n.",
+    "参观；访问；拜访",
+    "We will visit our grandparents."
+  ],
+  "voice": [
+    "n.",
+    "声音；嗓音；意见",
+    "She has a sweet voice."
+  ],
+  "visitor": [
+    "n.",
+    "访问者；参观者；客人",
+    "The museum gets many visitors."
+  ],
+  "wait": [
+    "v.",
+    "等待；等候",
+    "Please wait for me here."
+  ],
+  "wake": [
+    "v.",
+    "醒来；唤醒；使醒悟",
+    "I wake up at seven."
+  ],
+  "walk": [
+    "v./n.",
+    "走；步行；散步",
+    "We walk to school every day."
+  ],
+  "wall": [
+    "n.",
+    "墙；墙壁；围墙",
+    "There is a picture on the wall."
+  ],
+  "want": [
+    "v.",
+    "想要；需要；希望",
+    "I want a cup of tea."
+  ],
+  "war": [
+    "n.",
+    "战争；斗争",
+    "The war lasted four years."
+  ],
+  "warm": [
+    "adj./v.",
+    "温暖的；热情的；使暖和",
+    "The weather is warm today."
+  ],
+  "warn": [
+    "v.",
+    "警告；提醒",
+    "They warned us about the storm."
+  ],
+  "wash": [
+    "v.",
+    "洗；洗涤；冲刷",
+    "Wash your hands before dinner."
+  ],
+  "waste": [
+    "v./n.",
+    "浪费；废物；废弃物",
+    "Do not waste your time."
+  ],
+  "watch": [
+    "v./n.",
+    "观看；注视；手表",
+    "We watched a film last night."
+  ],
+  "water": [
+    "n./v.",
+    "水；浇水",
+    "Please give me some water."
+  ],
+  "wave": [
+    "n./v.",
+    "波浪；挥手；波动",
+    "She waved goodbye to us."
+  ],
+  "way": [
+    "n.",
+    "路；方法；方式",
+    "Can you show me the way?"
+  ],
+  "weak": [
+    "adj.",
+    "弱的；虚弱的；差的",
+    "He feels weak after the illness."
+  ],
+  "wear": [
+    "v.",
+    "穿；戴；磨损",
+    "She wears a long coat."
+  ],
+  "weather": [
+    "n.",
+    "天气；气象",
+    "The weather is fine today."
+  ],
+  "week": [
+    "n.",
+    "星期；周；一周",
+    "I work five days a week."
+  ],
+  "weight": [
+    "n.",
+    "重量；体重；分量",
+    "His weight has dropped a lot."
+  ],
+  "welcome": [
+    "v./adj.",
+    "欢迎；受欢迎的",
+    "Welcome to our school."
+  ],
+  "west": [
+    "n./adj.",
+    "西方；西部的",
+    "The sun sets in the west."
+  ],
+  "wet": [
+    "adj.",
+    "湿的；潮湿的；下雨的",
+    "His clothes were wet."
+  ],
+  "wheel": [
+    "n.",
+    "轮子；车轮；方向盘",
+    "The car lost a front wheel."
+  ],
+  "while": [
+    "conj./n.",
+    "当……的时候；虽然；一会儿",
+    "He read while I cooked."
+  ],
+  "whisper": [
+    "v./n.",
+    "低声说；耳语；低语",
+    "They whispered in the corner."
+  ],
+  "wide": [
+    "adj.",
+    "宽的；广阔的；广泛的",
+    "The river is very wide here."
+  ],
+  "wife": [
+    "n.",
+    "妻子；太太",
+    "His wife is a doctor."
+  ],
+  "wild": [
+    "adj.",
+    "野生的；狂野的；荒凉的",
+    "Wild flowers grow by the road."
+  ],
+  "win": [
+    "v.",
+    "赢得；获胜；获得",
+    "Our team will win the game."
+  ],
+  "wind": [
+    "n.",
+    "风；气流",
+    "A cold wind blew all night."
+  ],
+  "window": [
+    "n.",
+    "窗户；窗口",
+    "Please open the window."
+  ],
+  "wine": [
+    "n.",
+    "葡萄酒；酒",
+    "They drank red wine with dinner."
+  ],
+  "winter": [
+    "n.",
+    "冬天；冬季",
+    "It snows here in winter."
+  ],
+  "wire": [
+    "n.",
+    "电线；金属丝；导线",
+    "Do not touch that wire."
+  ],
+  "wish": [
+    "v./n.",
+    "希望；祝愿；愿望",
+    "I wish you good luck."
+  ],
+  "woman": [
+    "n.",
+    "女人；妇女",
+    "A woman asked me for help."
+  ],
+  "wonder": [
+    "v./n.",
+    "想知道；惊奇；奇迹",
+    "I wonder what he is doing."
+  ],
+  "wood": [
+    "n.",
+    "木头；木材；树林",
+    "The chair is made of wood."
+  ],
+  "wool": [
+    "n.",
+    "羊毛；毛线；毛织品",
+    "This sweater is made of wool."
+  ],
+  "word": [
+    "n.",
+    "词；单词；话语",
+    "I do not know this word."
+  ],
+  "work": [
+    "v./n.",
+    "工作；劳动；运转",
+    "He works in a bank."
+  ],
+  "world": [
+    "n.",
+    "世界；全世界；领域",
+    "She wants to travel the world."
+  ],
+  "worry": [
+    "v./n.",
+    "担心；忧虑；烦恼",
+    "Do not worry about me."
+  ],
+  "worth": [
+    "adj./n.",
+    "值……的；价值",
+    "This watch is worth a lot."
+  ],
+  "wound": [
+    "n./v.",
+    "伤口；创伤；使受伤",
+    "The doctor cleaned the wound."
+  ],
+  "wrap": [
+    "v.",
+    "包；裹；缠绕",
+    "Please wrap it in paper."
+  ],
+  "write": [
+    "v.",
+    "写；书写；写作",
+    "Please write your name here."
+  ],
+  "wrong": [
+    "adj./adv.",
+    "错误的；不对的；不合适的",
+    "Your answer is wrong."
+  ],
+  "yard": [
+    "n.",
+    "院子；庭院；码",
+    "The children played in the yard."
+  ],
+  "year": [
+    "n.",
+    "年；年度；岁",
+    "He lived here for a year."
+  ],
+  "yellow": [
+    "adj./n.",
+    "黄色的；黄色",
+    "She wore a yellow dress."
+  ],
+  "yesterday": [
+    "adv./n.",
+    "昨天；昨日",
+    "We met yesterday afternoon."
+  ],
+  "yet": [
+    "adv./conj.",
+    "还；仍然；然而",
+    "He has not finished yet."
+  ],
+  "young": [
+    "adj.",
+    "年轻的；幼小的",
+    "The young man helped us."
+  ],
+  "youth": [
+    "n.",
+    "青春；青年；年轻人",
+    "He spent his youth in the country."
+  ],
+  "zero": [
+    "num./n.",
+    "零；零点；最低点",
+    "The temperature is below zero."
+  ],
+  "zone": [
+    "n.",
+    "地区；区域；地带",
+    "This is a quiet zone."
+  ]
+}

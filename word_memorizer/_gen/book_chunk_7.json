@@ -1,0 +1,832 @@
+{
+  "routine": [
+    "n./adj.",
+    "常规；惯例；日常的",
+    "I follow a daily routine every morning."
+  ],
+  "rub": [
+    "v./n.",
+    "擦；摩擦；涂抹",
+    "She rubbed her eyes and yawned."
+  ],
+  "rural": [
+    "adj.",
+    "乡村的；农村的",
+    "He grew up in a quiet rural village."
+  ],
+  "sacrifice": [
+    "n./v.",
+    "牺牲；献出；祭品",
+    "Her parents sacrificed a lot for her."
+  ],
+  "saint": [
+    "n.",
+    "圣人；圣徒",
+    "The church is named after a saint."
+  ],
+  "sake": [
+    "n.",
+    "缘故；利益；日本清酒",
+    "For your own sake, please slow down."
+  ],
+  "sample": [
+    "n./v.",
+    "样品；样本；抽样",
+    "They tested a sample of the water."
+  ],
+  "satellite": [
+    "n.",
+    "卫星；人造卫星",
+    "The satellite sends pictures to Earth."
+  ],
+  "sauce": [
+    "n.",
+    "酱；调味汁",
+    "This pasta needs more tomato sauce."
+  ],
+  "scan": [
+    "v./n.",
+    "扫描；浏览；细看",
+    "Please scan the code with your phone."
+  ],
+  "scandal": [
+    "n.",
+    "丑闻；丑事",
+    "The scandal ruined his political career."
+  ],
+  "scar": [
+    "n./v.",
+    "伤疤；疤痕；留下创伤",
+    "He has a scar on his left arm."
+  ],
+  "scarce": [
+    "adj.",
+    "缺乏的；稀少的",
+    "Clean water is scarce in that area."
+  ],
+  "scare": [
+    "v./n.",
+    "惊吓；使害怕；惊恐",
+    "The loud noise scared the little girl."
+  ],
+  "scatter": [
+    "v.",
+    "撒；散开；驱散",
+    "The wind scattered the dry leaves."
+  ],
+  "scenery": [
+    "n.",
+    "风景；景色",
+    "The mountain scenery is truly amazing."
+  ],
+  "scent": [
+    "n.",
+    "香味；气味；踪迹",
+    "The scent of fresh flowers filled the room."
+  ],
+  "schedule": [
+    "n./v.",
+    "时间表；日程安排；安排",
+    "We are behind schedule again."
+  ],
+  "scholar": [
+    "n.",
+    "学者；奖学金获得者",
+    "He is a famous scholar in history."
+  ],
+  "scold": [
+    "v.",
+    "责骂；训斥",
+    "Mother scolded me for coming home late."
+  ],
+  "scope": [
+    "n.",
+    "范围；余地；机会",
+    "This question is beyond the scope of our study."
+  ],
+  "scout": [
+    "n./v.",
+    "侦察员；童子军；搜寻",
+    "They sent a scout to check the road."
+  ],
+  "scratch": [
+    "v./n.",
+    "抓；搔；刮擦；划痕",
+    "The cat scratched my hand."
+  ],
+  "scream": [
+    "v./n.",
+    "尖叫；呼喊声",
+    "She screamed when she saw the spider."
+  ],
+  "screw": [
+    "n./v.",
+    "螺丝；螺钉；拧紧",
+    "Tighten the screw with a screwdriver."
+  ],
+  "script": [
+    "n.",
+    "剧本；脚本；手迹",
+    "The actor read the script carefully."
+  ],
+  "seal": [
+    "n./v.",
+    "封条；印章；密封",
+    "Please seal the envelope before mailing."
+  ],
+  "second-hand": [
+    "adj./adv.",
+    "二手的；旧的；间接地",
+    "I bought a second-hand bike last week."
+  ],
+  "secondary": [
+    "adj.",
+    "次要的；中学的；第二的",
+    "Cost is secondary to safety here."
+  ],
+  "sector": [
+    "n.",
+    "部门；行业；扇形",
+    "He works in the service sector."
+  ],
+  "segment": [
+    "n./v.",
+    "部分；片段；分割",
+    "This segment of the road is closed."
+  ],
+  "seize": [
+    "v.",
+    "抓住；夺取；没收",
+    "He seized the chance to go abroad."
+  ],
+  "semester": [
+    "n.",
+    "学期",
+    "The new semester begins in September."
+  ],
+  "seminar": [
+    "n.",
+    "研讨会；讨论课",
+    "She gave a talk at the seminar."
+  ],
+  "senator": [
+    "n.",
+    "参议员",
+    "The senator voted against the bill."
+  ],
+  "sensible": [
+    "adj.",
+    "明智的；合理的；感觉得到的",
+    "It was sensible of you to leave early."
+  ],
+  "sensitive": [
+    "adj.",
+    "敏感的；灵敏的；体贴的",
+    "My skin is very sensitive to sunlight."
+  ],
+  "sequence": [
+    "n.",
+    "顺序；序列；一连串",
+    "The events happened in the right sequence."
+  ],
+  "session": [
+    "n.",
+    "会议；一段活动时间；学期",
+    "The training session lasted two hours."
+  ],
+  "setback": [
+    "n.",
+    "挫折；倒退",
+    "Losing the match was a real setback."
+  ],
+  "setting": [
+    "n.",
+    "环境；背景；设置",
+    "The novel's setting is a small town."
+  ],
+  "severe": [
+    "adj.",
+    "严重的；严厉的；剧烈的",
+    "He suffers from severe back pain."
+  ],
+  "shallow": [
+    "adj.",
+    "浅的；浅薄的",
+    "Children can swim in this shallow pool."
+  ],
+  "shave": [
+    "v./n.",
+    "剃；刮脸；削",
+    "He shaves every morning before work."
+  ],
+  "shed": [
+    "v./n.",
+    "脱落；流出；棚；小屋",
+    "The trees shed their leaves in autumn."
+  ],
+  "sheer": [
+    "adj./adv.",
+    "完全的；陡峭的；纯粹地",
+    "We climbed a sheer rock face."
+  ],
+  "shiver": [
+    "v./n.",
+    "颤抖；哆嗦",
+    "She shivered in the cold wind."
+  ],
+  "shore": [
+    "n.",
+    "海岸；岸边",
+    "We walked along the shore at dusk."
+  ],
+  "shortcoming": [
+    "n.",
+    "缺点；短处",
+    "Everyone has his own shortcomings."
+  ],
+  "shrink": [
+    "v.",
+    "收缩；变小；退缩",
+    "Wool clothes shrink in hot water."
+  ],
+  "sideways": [
+    "adv./adj.",
+    "斜着；向一侧",
+    "He turned his head sideways to listen."
+  ],
+  "siege": [
+    "n.",
+    "围攻；包围",
+    "The city was under siege for months."
+  ],
+  "silicon": [
+    "n.",
+    "硅",
+    "Silicon is widely used in computer chips."
+  ],
+  "simulate": [
+    "v.",
+    "模拟；假装",
+    "The software can simulate a real exam."
+  ],
+  "sin": [
+    "n./v.",
+    "罪；罪恶；犯罪",
+    "He confessed his sins to the priest."
+  ],
+  "sincere": [
+    "adj.",
+    "真诚的；诚恳的",
+    "Please accept my sincere apologies."
+  ],
+  "site": [
+    "n.",
+    "地点；场所；网站",
+    "They are building a new site here."
+  ],
+  "situate": [
+    "v.",
+    "使位于；使处于",
+    "The hotel is situated near the station."
+  ],
+  "skeleton": [
+    "n.",
+    "骨骼；骨架；梗概",
+    "The museum shows a dinosaur skeleton."
+  ],
+  "sketch": [
+    "n./v.",
+    "素描；概略；草拟",
+    "He made a quick sketch of the house."
+  ],
+  "slap": [
+    "v./n.",
+    "掴；拍；巴掌",
+    "She slapped him across the face."
+  ],
+  "slender": [
+    "adj.",
+    "苗条的；细长的；微薄的",
+    "She has slender hands and fingers."
+  ],
+  "slice": [
+    "n./v.",
+    "片；薄片；切开",
+    "He cut the bread into thin slices."
+  ],
+  "slide": [
+    "v./n.",
+    "滑动；滑落；幻灯片",
+    "The children love to slide on ice."
+  ],
+  "slim": [
+    "adj./v.",
+    "苗条的；微小的；减肥",
+    "She stays slim by running daily."
+  ],
+  "slip": [
+    "v./n.",
+    "滑倒；溜走；失误",
+    "Be careful not to slip on the wet floor."
+  ],
+  "slogan": [
+    "n.",
+    "标语；口号",
+    "The team has a catchy slogan."
+  ],
+  "slope": [
+    "n./v.",
+    "斜坡；坡度；倾斜",
+    "We skied down the gentle slope."
+  ],
+  "snack": [
+    "n.",
+    "小吃；点心",
+    "She bought a snack at the station."
+  ],
+  "so-called": [
+    "adj.",
+    "所谓的；号称的",
+    "This so-called expert gave no proof."
+  ],
+  "soak": [
+    "v.",
+    "浸泡；湿透",
+    "Soak the beans in water overnight."
+  ],
+  "soar": [
+    "v.",
+    "高飞；猛增；翱翔",
+    "Prices soared after the storm."
+  ],
+  "sociable": [
+    "adj.",
+    "好交际的；友善的",
+    "He is sociable and makes friends easily."
+  ],
+  "sociology": [
+    "n.",
+    "社会学",
+    "She studies sociology at university."
+  ],
+  "soda": [
+    "n.",
+    "汽水；苏打",
+    "I would like a cold soda."
+  ],
+  "solar": [
+    "adj.",
+    "太阳的；太阳能的",
+    "They installed solar panels on the roof."
+  ],
+  "sole": [
+    "adj./n.",
+    "唯一的；独自的；脚底",
+    "He is the sole owner of the farm."
+  ],
+  "solemn": [
+    "adj.",
+    "庄严的；严肃的",
+    "The judge spoke in a solemn voice."
+  ],
+  "somewhat": [
+    "adv.",
+    "有点；稍微",
+    "The room is somewhat too dark."
+  ],
+  "sophisticated": [
+    "adj.",
+    "复杂的；精密的；老练的",
+    "The lab has sophisticated equipment."
+  ],
+  "sore": [
+    "adj./n.",
+    "疼痛的；酸痛；痛处",
+    "My throat is sore today."
+  ],
+  "sorrow": [
+    "n.",
+    "悲伤；悲痛；伤心事",
+    "She hid her sorrow behind a smile."
+  ],
+  "span": [
+    "n./v.",
+    "跨度；一段时间；持续",
+    "His career spanned forty years."
+  ],
+  "spark": [
+    "n./v.",
+    "火花；闪光；引发",
+    "The match sparked a small fire."
+  ],
+  "species": [
+    "n.",
+    "物种；种类",
+    "Many species are in danger of extinction."
+  ],
+  "specimen": [
+    "n.",
+    "标本；样品",
+    "The lab tested a blood specimen."
+  ],
+  "speculate": [
+    "v.",
+    "推测；猜测；投机",
+    "We can only speculate about the cause."
+  ],
+  "sphere": [
+    "n.",
+    "球体；范围；领域",
+    "He is famous in the sphere of sports."
+  ],
+  "spill": [
+    "v./n.",
+    "溢出；洒出；溅落",
+    "Don't spill the coffee on the carpet."
+  ],
+  "spin": [
+    "v./n.",
+    "旋转；纺纱；甩干",
+    "The wheel began to spin very fast."
+  ],
+  "spit": [
+    "v./n.",
+    "吐；吐出；唾液",
+    "It is rude to spit in public."
+  ],
+  "splash": [
+    "v./n.",
+    "溅；泼；溅起的水花",
+    "He splashed water on his face."
+  ],
+  "splendid": [
+    "adj.",
+    "壮丽的；极好的",
+    "We had a splendid time at the party."
+  ],
+  "spoil": [
+    "v.",
+    "破坏；溺爱；变质",
+    "The rain spoiled our picnic."
+  ],
+  "sponsor": [
+    "n./v.",
+    "赞助商；发起人；赞助",
+    "A local bank will sponsor the event."
+  ],
+  "spontaneous": [
+    "adj.",
+    "自发的；自然的；即兴的",
+    "The crowd burst into spontaneous applause."
+  ],
+  "spouse": [
+    "n.",
+    "配偶",
+    "Each employee may bring a spouse."
+  ],
+  "spray": [
+    "v./n.",
+    "喷；喷洒；喷雾",
+    "She sprayed perfume on her neck."
+  ],
+  "spur": [
+    "v./n.",
+    "刺激；鼓舞；马刺",
+    "The result spurred him to work harder."
+  ],
+  "spy": [
+    "n./v.",
+    "间谍；侦探；暗中监视",
+    "The spy used a false name."
+  ],
+  "squeeze": [
+    "v./n.",
+    "挤压；挤；压榨",
+    "He squeezed the lemon into his tea."
+  ],
+  "stack": [
+    "n./v.",
+    "堆；垛；堆积",
+    "There is a stack of books on the desk."
+  ],
+  "staff": [
+    "n./v.",
+    "全体职员；staffing 配备人员",
+    "The staff are friendly to guests."
+  ],
+  "stain": [
+    "n./v.",
+    "污点；污渍；染污",
+    "The coffee left a stain on the cloth."
+  ],
+  "stake": [
+    "n./v.",
+    "利害关系；股份；赌注",
+    "Many jobs are at stake in this decision."
+  ],
+  "stale": [
+    "adj.",
+    "不新鲜的；陈旧的",
+    "The bread has gone stale."
+  ],
+  "standard": [
+    "n./adj.",
+    "标准；规范；标准的",
+    "Their living standard has improved."
+  ],
+  "standpoint": [
+    "n.",
+    "立场；观点",
+    "From my standpoint, the plan is risky."
+  ],
+  "stare": [
+    "v./n.",
+    "凝视；盯着看",
+    "He stared at the screen for hours."
+  ],
+  "startle": [
+    "v.",
+    "使惊吓；使震惊",
+    "The sudden knock startled her."
+  ],
+  "static": [
+    "adj./n.",
+    "静态的；静止的；静电",
+    "The picture stayed static for a minute."
+  ],
+  "statistic": [
+    "n.",
+    "统计数字；统计资料",
+    "This statistic shows a clear rise."
+  ],
+  "statue": [
+    "n.",
+    "雕像；塑像",
+    "There is a statue of the founder here."
+  ],
+  "steady": [
+    "adj./v.",
+    "平稳的；稳定的；使稳住",
+    "He walked at a steady pace."
+  ],
+  "steam": [
+    "n./v.",
+    "蒸汽；水汽；蒸煮",
+    "Steam rose from the hot soup."
+  ],
+  "steep": [
+    "adj.",
+    "陡峭的；急剧的",
+    "The road became steep near the top."
+  ],
+  "steer": [
+    "v.",
+    "驾驶；引导；操纵",
+    "She steered the boat towards the shore."
+  ],
+  "stem": [
+    "n./v.",
+    "茎；干；起源于",
+    "The problem stems from poor planning."
+  ],
+  "stiff": [
+    "adj.",
+    "僵硬的；生硬的；严厉的",
+    "My neck feels stiff this morning."
+  ],
+  "stimulate": [
+    "v.",
+    "刺激；激励；促进",
+    "Music can stimulate the imagination."
+  ],
+  "sting": [
+    "v./n.",
+    "刺；叮；剧痛",
+    "A bee may sting if you disturb it."
+  ],
+  "stir": [
+    "v./n.",
+    "搅拌；搅动；激起",
+    "Stir the soup gently for two minutes."
+  ],
+  "stock": [
+    "n./v.",
+    "存货；股份；储备",
+    "The shop is out of stock."
+  ],
+  "strain": [
+    "n./v.",
+    "压力；拉紧；扭伤",
+    "Reading in the dark strains your eyes."
+  ],
+  "straw": [
+    "n.",
+    "稻草；吸管",
+    "She drank juice through a straw."
+  ],
+  "stream": [
+    "n./v.",
+    "小河；水流；流动",
+    "A small stream runs behind the house."
+  ],
+  "stride": [
+    "v./n.",
+    "大步走；进展；进步",
+    "He walked with long strides."
+  ],
+  "strip": [
+    "v./n.",
+    "剥去；脱去；条；带",
+    "He stripped the paint off the door."
+  ],
+  "stripe": [
+    "n.",
+    "条纹；斑纹",
+    "The shirt has blue and white stripes."
+  ],
+  "strive": [
+    "v.",
+    "努力；奋斗；力求",
+    "We must strive to do our best."
+  ],
+  "stroke": [
+    "n./v.",
+    "中风；stroke；轻抚",
+    "The stroke 笔触 of his brush is bold."
+  ],
+  "style": [
+    "n./v.",
+    "风格；样式；方式",
+    "She writes in a simple style."
+  ],
+  "subsequent": [
+    "adj.",
+    "随后的；后来的",
+    "The subsequent events proved him right."
+  ],
+  "substance": [
+    "n.",
+    "物质；实质；要旨",
+    "Salt is a common chemical substance."
+  ],
+  "substitute": [
+    "n./v.",
+    "代替者；替代品；代替",
+    "You can substitute oil for butter."
+  ],
+  "subtract": [
+    "v.",
+    "减；减去",
+    "Subtract five from ten and you get five."
+  ],
+  "suburb": [
+    "n.",
+    "郊区；近郊",
+    "They live in a quiet suburb."
+  ],
+  "successor": [
+    "n.",
+    "接班人；继任者",
+    "He named his son as his successor."
+  ],
+  "suck": [
+    "v.",
+    "吸；吮；吸收",
+    "The baby sucked milk from the bottle."
+  ],
+  "sum": [
+    "n./v.",
+    "总数；金额；总结",
+    "He paid a large sum of money."
+  ],
+  "summary": [
+    "n./adj.",
+    "摘要；总结；概括的",
+    "Write a short summary of the story."
+  ],
+  "summit": [
+    "n.",
+    "最高点；山顶；峰会",
+    "They reached the summit at dawn."
+  ],
+  "sunlight": [
+    "n.",
+    "阳光",
+    "Plants need sunlight to grow."
+  ],
+  "sunset": [
+    "n.",
+    "日落；傍晚",
+    "We watched the sunset from the beach."
+  ],
+  "super": [
+    "adj./adv.",
+    "极好的；超级的",
+    "The new phone is super fast."
+  ],
+  "superb": [
+    "adj.",
+    "极好的；卓越的",
+    "The meal was superb from start to finish."
+  ],
+  "superficial": [
+    "adj.",
+    "表面的；肤浅的",
+    "His knowledge of art is rather superficial."
+  ],
+  "superior": [
+    "adj./n.",
+    "更好的；上级的；上级",
+    "This model is superior to the old one."
+  ],
+  "supervise": [
+    "v.",
+    "监督；管理；指导",
+    "A teacher will supervise the exam."
+  ],
+  "supplement": [
+    "n./v.",
+    "补充；增补；补充物",
+    "He takes a vitamin supplement daily."
+  ],
+  "suppose": [
+    "v.",
+    "假设；认为；猜想",
+    "I suppose you are right about that."
+  ],
+  "suppress": [
+    "v.",
+    "镇压；抑制；隐瞒",
+    "She could not suppress a smile."
+  ],
+  "supreme": [
+    "adj.",
+    "最高的；至上的；极度的",
+    "He made the supreme sacrifice for others."
+  ],
+  "sure": [
+    "adj./adv.",
+    "确信的；肯定的；当然",
+    "Are you sure about the answer?"
+  ],
+  "surface": [
+    "n./v.",
+    "表面；外表；浮出水面",
+    "The surface of the lake was calm."
+  ],
+  "surge": [
+    "n./v.",
+    "激增；涌动；突然上涨",
+    "There was a surge in ticket sales."
+  ],
+  "surgery": [
+    "n.",
+    "外科手术；手术室",
+    "She needs surgery on her knee."
+  ],
+  "surname": [
+    "n.",
+    "姓；姓氏",
+    "Please write your surname first."
+  ],
+  "surplus": [
+    "n./adj.",
+    "剩余；过剩；剩余的",
+    "They have a surplus of grain this year."
+  ],
+  "surrender": [
+    "v./n.",
+    "投降；交出；放弃",
+    "The soldiers refused to surrender."
+  ],
+  "suspend": [
+    "v.",
+    "暂停；中止；悬挂",
+    "The game was suspended for rain."
+  ],
+  "swallow": [
+    "v./n.",
+    "吞下；咽；燕子",
+    "He swallowed the pill with water."
+  ],
+  "sway": [
+    "v./n.",
+    "摇摆；摇动；影响",
+    "The trees swayed in the strong wind."
+  ],
+  "swear": [
+    "v.",
+    "发誓；宣誓；咒骂",
+    "I swear I never broke it."
+  ],
+  "sweat": [
+    "n./v.",
+    "汗水；出汗；流汗",
+    "His shirt was wet with sweat."
+  ],
+  "sweep": [
+    "v./n.",
+    "扫；打扫；席卷",
+    "She will sweep the kitchen tonight."
+  ]
+}
